@@ -5,8 +5,8 @@ language: en
 aliases: [YouTube, 油管, 油土鳖, YouTube Podcasts]
 country: 美国
 parent: Google / Alphabet
-sources: 9
-updated: 2026-06-05
+sources: 10
+updated: 2026-10-01
 title: "YouTube"
 ---
 
@@ -30,6 +30,8 @@ title: "YouTube"
 | Q4 2025 | **32%** | 25% | 20% | Edison（时间占比 Share of Ear）|
 
 数据序列详见 [[sources/infinite-dial-reports|The Infinite Dial 历年报告]]。
+
+**Podcast Landscape 2026 交叉验证**（Sounds Profitable，18+ 成人，2026-08）：过去 12 个月使用率 **63%**（YouTube 系去重 **68%**）仍是第一；**最常用平台 40%** 与 2025 年持平；智能电视端最常用播客应用 **71%**（2025: 76%）大幅领先第二名 Netflix（12%）。 Podcast-Landscape-2026-Part-One-Core-Consumption-Metrics.pdf
 
 > **"到达率第一"≠"时长第一"**：James Cridland 提醒——"YouTube 在触及上第一，但对播客真正赚钱的是总收听时长"；Edison 数据显示 Spotify 听众每周收听比 YouTube 用户多 **48 分钟**。深度叙事核心受众更聚集于 Apple（到达率 11% 但时间占比 20%）。 2026-好聽又要好看！影片 Podcast 的時代已經到來｜天下雜誌
 
@@ -83,3 +85,4 @@ title: "YouTube"
 - 2024-Spotify Takes Aim at YouTube in Battle for Podcasts
 - 2026-好聽又要好看！影片 Podcast 的時代已經到來｜天下雜誌
 - 2025-视频播客
+- Podcast-Landscape-2026-Part-One-Core-Consumption-Metrics.pdf

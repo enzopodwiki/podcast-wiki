@@ -1,8 +1,8 @@
 ---
 type: niche
 markets: [us, china-mainland, taiwan]
-sources: 15
-updated: 2026-06-06
+sources: 16
+updated: 2026-06-29
 title: "新闻播客"
 ---
 
@@ -115,6 +115,16 @@ title: "新闻播客"
 - **[[shows/duanwen|《端闻》]]** — [[roles/the-initium|端传媒]]出品，音频总监[[creators/yang-yi|杨一]]（JustPod 联合创始人）主导；**对标[[shows/the-daily|《The Daily》]]**；填补中文独立无审查音频新闻的市场空白；每周 2 集，目标日更
 - **[[shows/shengdong-zaokafei|《声动早咖啡》]]** — [[roles/shengdong-huopo|声动活泼]]出品（2021.07 上线），中文少见的**资讯短播客**：周一、三、五早间更新、单期 **15 分钟**、高密度商业科技资讯，结构为"短解读 + 长解读"。制作人 **Mengyi**（近十年传统广播人转型）把自己定位为**制作人而非主播**（产品化、专业化思维）：团队 12 小时内完成选题→文稿→录制→后期全流程 + 三审（制作人/制作小组/[[creators/xu-tao|徐涛]]监制），以"走向日更"为目标。后长期霸榜[[roles/xiaoyuzhou|小宇宙]]最热榜，成为大陆短播客标杆。详见 [[shows/shengdong-zaokafei|《声动早咖啡》]]。 2021-一档走向日更的短播客是如何诞生的？丨若有所播
 
+### 媒体人科技商业访谈（新闻 × 商业交叉，2026）
+
+继机构新闻播客（《端闻》对标《The Daily》）之后，又一批**科技/商业/特稿记者**把深度报道能力延伸到长访谈——内容兼具新闻报道与商业洞察属性，处在新闻播客与 [[niches/business-podcast|商业播客]] 的交叉地带：
+
+- **[[shows/latetalk|《晚点聊 LateTalk》]]**（[[creators/cheng-manqi|程曼祺]]，[[roles/latepost|晚点 LatePost]]）——机构媒体把科技商业报道延伸到长对话（机构媒体播客化）。
+- **[[shows/light-the-star|《漫谈 Light the Star》]]**（[[creators/wei-shijie|卫诗婕]]）——社会调查/特稿记者转向独立访谈（独立作者公司化）。
+- **[[shows/zhang-xiaojun-fangtanlu|《张小珺商业访谈录》]]**（[[creators/zhang-xiaojun|张小珺]]）——2-4 小时超长深访（长访谈工作室化）。
+
+与机构日播新闻不同，它们的价值在"现场判断/追问能力"而非时效——"播客被重新定价，定的不是声音，而是提问者"。框架见 [[trends/media-people-podcasts|媒体人播客化]]。 2026-从深度报道到长访谈：媒体人重做播客的商业逻辑
+
 ---
 
 ## 关联
@@ -122,8 +132,8 @@ title: "新闻播客"
 - 节目：[[shows/the-real-story|《The Real Story》]]、[[shows/zhang-ao-tongxue|《张奥同学》]]、[[shows/the-daily|《The Daily》]]、[[shows/duanwen|《端闻》]]
 - 创作者：[[creators/liu-zhixin|刘致昕]]、[[creators/lan-wanzhen|蓝婉甄]]、[[creators/zhan-wanru|詹婉如]]、[[creators/zhang-ao|张奥]]、[[creators/lin-qihao|林齐晧]]
 - 平台：[[roles/zhuanjiao-intl|《转角国际》]]
-- 相邻垂类：[[narrative-podcast|叙事播客]]（边界关系见上方"定义"）
-- 趋势：与[[trends/branded-podcasts|品牌播客]]共用一些方法（机构做播客）
+- 相邻垂类：[[narrative-podcast|叙事播客]]（边界关系见上方"定义"）、[[niches/business-podcast|商业播客]]（媒体人科技商业访谈与之交叉）
+- 趋势：与[[trends/branded-podcasts|品牌播客]]共用一些方法（机构做播客）；[[trends/media-people-podcasts|媒体人播客化]]
 - 市场：[[markets/taiwan|台湾]]、[[markets/us|美国]]、[[markets/china-mainland|大陆]]
 
 ## 引用来源
@@ -143,3 +153,4 @@ title: "新闻播客"
 - 2021 年台湾播客新闻奖
 - 2022-让刷牙时间变得容易的「短播客」丨若有所播
 - 2021-一档走向日更的短播客是如何诞生的？丨若有所播
+- 2026-从深度报道到长访谈：媒体人重做播客的商业逻辑

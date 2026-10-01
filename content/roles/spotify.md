@@ -4,8 +4,8 @@ markets: [us]
 language: en
 aliases: [Spotify]
 country: 美国（瑞典背景）
-sources: 13
-updated: 2026-06-06
+sources: 14
+updated: 2026-10-01
 title: "Spotify"
 ---
 
@@ -80,6 +80,10 @@ title: "Spotify"
 - **邀请纯 YouTuber 入驻抢眼球**：把只有视频、没有播客的 YouTube 博主请进 Spotify 播客页——美食博主 **Nick DiGiovanni** 原封搬运热门视频后登顶 **Spotify 美区艺术类播客榜第一**；游戏直播博主 **JackSepticEye**、旅游博主 **Ryan Trahan** 亦名列前茅。不追求独家，只为培养"在 Spotify 也能看视频"的用户印象、曲线促增长。
 - **围墙花园策略复盘（新闻实验室）**：Spotify 花数年 >$10 亿建播客围墙花园（想做"音频界 Netflix"），名人独家（梅根哈里/奥巴马/金卡戴珊）多为开局火爆后收听走低；JRE、Call Her Daddy、Emma Chamberlain《Anything Goes》等头部独家**到期后立刻回归或入驻 YouTube**。结论：Spotify 做到了"把播客引入 + 让人在站内听"，但**没真正从对手处留住用户**，真正的病毒式增长发生在围墙外的算法互联网。前 Spotify 高管 Max Cutler："未来的播客将以多媒介、多平台形式存在，与 YouTube 上的深夜秀无限接近。" 2025-视频播客
 - 2025-不得不视频化的播客，还是播客吗？
+
+### 2026：份额稳固但大屏失守
+
+Sounds Profitable《[[sources/podcast-landscape-reports|The Podcast Landscape]] 2026》（2026-08 调查）：过去 12 个月使用率 **33%**、**最常用平台 17%**（2025: 18%）——稳居 [[roles/youtube|YouTube]]（40%）之后的第二；**但智能电视端最常用播客应用从 7% 降至 4%**，被首年入局的 Netflix（12%）明显反超——手机/耳机场景的份额优势没有延伸到大屏，客厅是 Spotify 相对 [[roles/netflix|Netflix]] 与 YouTube 的短板。 Podcast-Landscape-2026-Part-One-Core-Consumption-Metrics.pdf
 
 ## 产品与商业模式
 
@@ -161,3 +165,4 @@ Daniel Ek："**正在变成全是视频，挺讽刺的**……5 年前你说人�
 - 2025-视频播客
 - 2024-A Few Blockbuster Podcasts Are Making All the Money
 - 2020-体育播客竟有如此大的价值？这家新媒体公司因它作价上亿美元
+- Podcast-Landscape-2026-Part-One-Core-Consumption-Metrics.pdf

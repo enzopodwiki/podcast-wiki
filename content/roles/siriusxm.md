@@ -3,8 +3,8 @@ type: platform
 markets: [us]
 language: en
 aliases: [SiriusXM, Sirius, Sirius XM, 天狼星]
-sources: 6
-updated: 2026-06-11
+sources: 7
+updated: 2026-10-01
 title: "SiriusXM"
 ---
 
@@ -33,7 +33,7 @@ title: "SiriusXM"
 
 ## 平台份额
 
-2025 年美国播客听众常用平台排名中居**第 8（4%）**，在 YouTube/Spotify/Apple 三强之后的长尾梯队。2025-The Podcast Landscape
+Sounds Profitable《[[sources/podcast-landscape-reports|The Podcast Landscape]]》"最常用播客平台"口径：**2025 年 4%（第 8）→ 2026 年 2%**——在 YouTube（40%）/ Spotify（17%）/ Apple Podcasts（8%）三强之后的长尾梯队中进一步下滑，与 YouTube Music、Amazon Music、iHeartRadio（各 3%）同档。2026 问卷新增 Netflix（5%）、Tubi 等选项亦带来机械性稀释。 Podcast-Landscape-2026-Part-One-Core-Consumption-Metrics.pdf
 
 ## 关联
 
@@ -50,3 +50,4 @@ title: "SiriusXM"
 - 2023-Spotify’s $1 Billion Podcast Bet Turns Into a Serial Drama - WSJ
 - 2024-Why podcast execs are making a play for advertisers’ influencer budgets - Digiday
 - 2025-The Podcast Landscape
+- Podcast-Landscape-2026-Part-One-Core-Consumption-Metrics.pdf

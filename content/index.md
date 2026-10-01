@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-06-06
+updated: 2026-10-01
 
 title: "Wiki 索引"
 ---
@@ -15,7 +15,7 @@ title: "Wiki 索引"
 
 ## 市场 (markets/)
 
-- [[markets/us]] — 美国市场（引用 41）| 月度消费 58%，YouTube 第一 39%，2025 全球听众 5.84 亿，Joe Rogan 1100万/集；Pablo Torre 2026 普利策
+- [[markets/us]] — 美国市场（引用 42）| Edison 月度消费 58%（2026，12+ 含视频），Landscape 18+ 口径 55% 三年持平；YouTube 第一 40%，Netflix 2026 首年成第三大平台；2025 全球听众 5.84 亿，Joe Rogan 1100万/集；Pablo Torre 2026 普利策
 - [[markets/china-mainland]] — 中国大陆市场（引用 73）| 2025 听众破 1.5 亿，头部商单占比 10-20%（未饱和），小宇宙口碑 vs 喜马拉雅变现；后抖音"飞地"
 - [[markets/taiwan]] — 台湾市场（引用 32）| DAI 广告达 2023 年 172%（年增逾 70%），广告 CAGR 30.2%，YouTube 45% 第一，金钟奖驱动精品化
 - [[markets/southeast-asia]] — 东南亚华语播客（马来西亚 + 新加坡，新兴幼苗市场，引用 2）
@@ -24,19 +24,21 @@ title: "Wiki 索引"
 
 - [[trends/podcast-ads]] — 播客广告（引用 57）| 美国 IAB 口径 18→19→24→25 亿（2022-2025E）；大陆 CPM 0.05-0.1 元/次（vs 微信 1.5 元）；DAI vs 口播之争（口播回想率 71%）
 - [[trends/branded-podcasts]] — 品牌播客（引用 29）| 大陆 2024 共 171 档（75% 持续更新）；三种路径：自制/定制/赞助；Marcast 厂牌化方法论
-- [[trends/video-podcasts]] — 视频播客（引用 27）| YouTube 美国第一 39%；B 站视频播客时长 +270%（69→259 亿分钟）；影视业反向收购播客
-- [[trends/audience-psychology]] — 播客听众心理（引用 1）| 娱乐 87% vs 学习 88%；Tobin & Guadagno 2022 PLOS ONE：开放性/认知需求正相关，归属感需求负相关
+- [[trends/video-podcasts]] — 视频播客（引用 28）| 2026 美国 44% 消费者周看视频播客、Smart TV 唯一增长设备（8→9→12%）、观看挤压超长背景收听；YouTube 美国第一 39%；B 站视频播客时长 +270%（69→259 亿分钟）；影视业反向收购播客
+- [[trends/audience-psychology]] — 播客听众心理（引用 2）| 娱乐 87% vs 学习 88%；Landscape 2026：话题讨论 79% 第一、40% 至少偶尔共同消费；Tobin & Guadagno 2022 PLOS ONE：开放性/认知需求正相关，归属感需求负相关
 - [[trends/podcast-label]] — 播客厂牌（行业化标志，20 家厂牌近 200 档，MCN 消退，引用 1）
+- [[trends/media-people-podcasts]] — 媒体人播客化（专业提问者重做播客；三模型=机构媒体/独立作者/长访谈工作室；"播客重新定价的是提问者"；上游入口商业逻辑，引用 1）
 
 ## 播客平台 (roles/ → type: platform)
 
 ### 美国
-- [[roles/youtube]] — YouTube（2023 起美国第一播客平台，Q4'25 到达率 39%；视频+Shorts发现+$18 CPM+客厅大屏；B 站对标范本，引用 9）
-- [[roles/spotify]]（引用 11）| $1B 播客赌局：$2.86亿买工作室→H1 亏 $5.65亿→三波裁员→2023 接近盈利；2024 视频反击 YouTube
+- [[roles/youtube]] — YouTube（2023 起美国第一播客平台，Q4'25 到达率 39%；2026 被点名 63%/最常用 40%/大屏 71%；视频+Shorts发现+$18 CPM+客厅大屏；B 站对标范本，引用 10）
+- [[roles/spotify]]（引用 14）| $1B 播客赌局：$2.86亿买工作室→H1 亏 $5.65亿→三波裁员→2023 接近盈利；2024 视频反击 YouTube；2026 最常用 17% 但大屏被 Netflix 反超（4% vs 12%）
 
-- [[roles/apple-podcasts]] — Apple Podcasts（播客生态奠基分发渠道，"佛系"守护者；2005 iTunes 去中心化、2019 中国区下架风波、2021 付费订阅，引用 7）
+- [[roles/apple-podcasts]] — Apple Podcasts（播客生态奠基分发渠道，"佛系"守护者；2005 iTunes 去中心化、2019 中国区下架风波、2021 付费订阅；2026 most-used 11%→8%，原生阵营 19%→15%，引用 8）
+- [[roles/netflix]] — Netflix（流媒体平台，2026.01 首年上架播客即成第三大被点名平台 21%、most-used 5%、大屏 12% 居第二；流媒体片库路径 vs B 站社区路径，引用 1）
 - [[roles/pocket-casts]] — Pocket Casts（泛用型客户端，2022 开源；Automattic 旗下，引用 1）
-- [[roles/siriusxm]] — SiriusXM（卫星广播巨头，2020s 起重金签头部 + 捆绑订阅；Call Her Daddy 近 $100M，引用 6）
+- [[roles/siriusxm]] — SiriusXM（卫星广播巨头，2020s 起重金签头部 + 捆绑订阅；Call Her Daddy 近 $100M；2026 most-used 4%→2%，引用 7）
 
 ### 中国大陆
 - 当代主导：[[roles/xiaoyuzhou]]（引用 20）| 听众女性 68%，日均 79 分钟，小宇宙做口碑（分成 1:9/外链最松）；[[roles/jike]] — 即刻（小宇宙母公司，2019 下架危机中孵化小宇宙，引用 3）
@@ -63,6 +65,7 @@ title: "Wiki 索引"
 
 ### 媒体机构
 - [[roles/nyt]] — 纽约时报（美国；NYT Audio app=订阅留存工具，The Daily / 收购 Serial·Athletic·Audm，引用 1）
+- [[roles/latepost]] — 晚点 LatePost（大陆科技商业深度报道媒体，信息密度高；旗下《晚点聊 LateTalk》=机构媒体播客化，引用 1）
 - [[roles/twreporter]] — 报导者（台湾，非营利深度报道）
 - [[roles/the-initium]] — 端传媒（独立华语新闻媒体，引用 1）
 - [[roles/zhuanjiao-intl]] — 转角国际（联合新闻网，引用 1）
@@ -107,6 +110,7 @@ title: "Wiki 索引"
 - 品牌营销头部：[[shows/aotu-dianbo]]（引用 3）、[[shows/xiexing-liaotian]]
 - 品牌播客旗舰：[[shows/yanzhong-huashu]] — 《岩中花述》（GIADA 出品，鲁豫常驻，小宇宙 397 万+（2026），"姐学"四金花之一，引用 4）
 - 科技商业：[[shows/guigu-101]] — 《硅谷101》（泓君，中英文，165 期，精准触达决策层，引用 1）
+- 媒体人科技商业访谈（商业×新闻交叉，2026）：[[shows/latetalk]] — 《晚点聊 LateTalk》（晚点 LatePost，机构媒体播客化，引用 1）、[[shows/light-the-star]] — 《漫谈 Light the Star》（卫诗婕，独立作者公司化，引用 1）、[[shows/zhang-xiaojun-fangtanlu]] — 《张小珺商业访谈录》（2-4h 超长访谈，长访谈工作室化，引用 1）
 - 商业财经×女性：[[shows/gaoqian-nvhai]] — 《搞钱女孩》（2023 上线，小宇宙 100 万+（2026），年 GMV 百万，引用 1）
 - 体育×付费连载：[[shows/yangkan]] — 《杨侃》（杨毅，2020 上线喜马拉雅、2024 转付费；《马家军》6 期销售额超 100 万、复购 95%+，评书"栓扣"；杨毅称"孤例"不可复制，引用 2）
 - 旅行/人文：[[shows/zhuangyouzhe]] — 《壮游者》（Yang，前《体坛周报》编辑裸辞环球；"人文声音游记"，5 万+订阅，线下沙龙起源，newsletter 付费探索，引用 1）
@@ -171,6 +175,7 @@ title: "Wiki 索引"
 - 精品主播（2021 播客荚访谈）：[[creators/shiyi]] — 拾壹（音乐播客《歪波音室》+ 声动活泼，引用 1）、[[creators/li-qianling]] — 李倩玲 Bessie（WPP 前中国区 CEO，《贝望录》，引用 1）、[[creators/liu-fei]] — 刘飞（产品经理/作家，《三五环》，引用 1）
 - 厂牌主理人/主播（2021-2025）：[[creators/li-make]] — 李马克（Marcast 创始人，品牌策划，引用 2）、[[creators/xiaozhang-zhizhi]] — 小张 & 治治（《贤者时间》治愈系友情，引用 1）
 - 媒体人/垂类主播：[[creators/fang-kecheng]] — 方可成（港中文新闻学者，《放晴早安》/解困式报道，引用 1）、[[creators/chen-meng]] — 陈萌（前搜狐体育，《不懂球》，引用 1）、[[creators/bomi]] — 波米（前电影记者，《反派影评》，引用 1）、[[creators/xiao-wenjie]] — 肖文杰（第一财经，《商业就是这样》/《Just MINI》，引用 1）
+- 媒体人重做播客（专业提问者，2026）：[[creators/cheng-manqi]] — 程曼祺（晚点 LatePost，《晚点聊 LateTalk》，机构媒体播客化，引用 1）、[[creators/wei-shijie]] — 卫诗婕（前特稿记者/科技媒体主编，《漫谈 Light the Star》，独立作者公司化，引用 1）、[[creators/zhang-xiaojun]] — 张小珺（《商业访谈录》，2-4h 超长访谈，长访谈工作室化，引用 1）
 
 ### 台湾
 - [[creators/liu-zhixin]]、[[creators/lan-wanzhen]]、[[creators/chen-liya]] — 陈莉雅（一手故事）
@@ -213,4 +218,4 @@ title: "Wiki 索引"
 - [[sources/xiaoyuzhou-reports]] — 小宇宙年度播客趋势（2023/2024/2025）三份，平台行为数据驱动的内容风向年报
 - [[sources/cpa-reports]] — CPA中文播客白皮书（2023/2024/2025/2026）四份，中文播客商业化视角最系统的纵向调研数据；2026 版（N=1916/545）加入十大趋势 + 营销新三角（场景化×人格化×社区化）
 - [[sources/infinite-dial-reports]] — The Infinite Dial（2020-2026）七份，Edison Research美国播客听众年度调研，最权威的美国市场纵向数据集
-- [[sources/podcast-landscape-reports]] — The Podcast Landscape（2023-2025）三份，Sounds Profitable × Signal Hill年中调研，美国成年人受众画像与动机最详细的纵向数据
+- [[sources/podcast-landscape-reports]] — The Podcast Landscape（2023-2026）四份，Sounds Profitable × Signal Hill 年度调研，美国成年人受众画像最详细的纵向数据；2026 版（N=5,473，分册制）Netflix 首年成第三大平台、触达三年持平、中位时长 4h 不变

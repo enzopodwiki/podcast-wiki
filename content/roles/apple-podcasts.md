@@ -4,8 +4,8 @@ markets: [us, china-mainland]
 language: en
 aliases: [Apple Podcasts, 苹果播客, iTunes Podcasts, Podcasts App]
 country: 美国
-sources: 9
-updated: 2026-06-06
+sources: 10
+updated: 2026-10-01
 title: "Apple Podcasts（苹果播客）"
 ---
 
@@ -70,6 +70,13 @@ title: "Apple Podcasts（苹果播客）"
 ### 2023-2026
 - **2023 末「自动下载」政策变更**：以往 iPhone 用户订阅某播客后，苹果会自动把后续每集下载到手机（即便从未收听）；更新后不再自动下载，许多节目**下载量骤降 20–30% 甚至更多**——一度冲击以"下载"计价的播客广告。详见 [[trends/podcast-ads|播客广告]]。 2024-A Few Blockbuster Podcasts Are Making All the Money
 - **目录规模**：Apple Podcasts 可下载节目数从 2020.03 的 **92.7 万** 增至 2026.03 的近 **300 万**（Podcast Industry Insights）——供给端持续膨胀，但收听与广告高度向头部集中。 2026-The Veteran Podcasters Hanging Up Their Headphones
+
+### 份额持续收缩（Podcast Landscape 2026）
+
+Sounds Profitable《[[sources/podcast-landscape-reports|The Podcast Landscape]] 2026》（2026-08，18+ 美国成人）：
+
+- **最常用平台份额 11% → 8%**（2025→2026），为该调查中最大单项跌幅；过去 12 个月使用率仅 **15%**（YouTube 63%、Spotify 33%、**Netflix 首年 21% 即反超**）。 Podcast-Landscape-2026-Part-One-Core-Consumption-Metrics.pdf
+- **"播客原生应用"阵营整体失守**：含 Apple Podcasts、Pocket Casts、Overcast、Podcast Addict、Spreaker、TuneIn、NPR、SoundCloud、播客官网在内的阵营，合计最常用份额 **19% → 15%**——开放 RSS 生态的客户端阵地正被视频/流媒体平台（YouTube 40%、Netflix 5%）蚕食。对"佛系守护者"而言，2005 年确立的开放生态第一次同时面对分发份额与心智份额的双重流失。
 
 ## 产品与商业模式
 
@@ -136,3 +143,4 @@ title: "Apple Podcasts（苹果播客）"
 - 2026-播客≠podcast
 - 2024-A Few Blockbuster Podcasts Are Making All the Money
 - 2026-The Veteran Podcasters Hanging Up Their Headphones
+- Podcast-Landscape-2026-Part-One-Core-Consumption-Metrics.pdf
