@@ -14,6 +14,7 @@
   E6 frontmatter sources 与实际 raw 引用数不符
   E7 markets 取值不在允许集合内或顺序不规范
   E8 logs/log.md 条目数超过 schema 上限（50）
+  E9 正文中的 #话题 会被 Obsidian/Quartz 解析成标签（生成空标签页）
   W1 孤儿页（无入链）
   W2 raw 文件名含 shell 危险字符（$ 等）
   W3 页面缺 language / aliases
@@ -46,6 +47,8 @@ INDEX_EXEMPT_BASENAMES = {"index.md", "log.md", "选题池.md"}
 # 数值+单位，用于 W5 跨页复制检测
 NUM_RE = re.compile(r"\d[\d,.]*\s*(?:亿|万|%|％|分钟|小时|美元|美金|元|次|集|档|家|人|条|篇|期)")
 SUMMARY_RE = re.compile(r"(?m)^> |速览|一句话|摘要|身份卡片|核心定位")
+# 与 Quartz 的 tagRegex 等价：# 后跟字母/数字/下划线/连字符/中文，可含 / 分段
+TAG_RE = re.compile(r"#(?:[-_\w\u4e00-\u9fff])+(?:/[-_\w\u4e00-\u9fff]+)*")
 
 
 def parse_fm(fm: str | None) -> dict:
@@ -291,6 +294,27 @@ def main() -> int:
                     )
     else:
         errors["E4 index 未注册"].append("wiki/index.md 不存在")
+
+    # E9 正文中的 #话题（Obsidian 与 Quartz 都会解析成标签，生成只有几处提及的空标签页）
+    tag_hits = []
+    for rel, info in page_info.items():
+        if is_log(rel):
+            continue
+        body = re.sub(r"```.*?```", "", info["body"], flags=re.S)   # 围栏代码
+        body = re.sub(r"`[^`\n]+`", "", body)                        # 行内代码
+        for i, line in enumerate(body.split("\n"), 1):
+            if re.match(r"^\s*#{1,6}\s", line):
+                continue  # 标题
+            for m in TAG_RE.finditer(line):
+                if m.start() > 0 and line[m.start() - 1] not in " \t":
+                    continue  # Quartz 只认行首或空格后的 #
+                if line[:m.start()].endswith("("):
+                    continue  # 链接锚点
+                if not re.search(r"[^\d/]", m.group(0)[1:]):
+                    continue  # 纯数字（#1、#104）不算标签——Obsidian 与 Quartz 都要求至少一个非数字字符
+                tag_hits.append(f"{rel}:{i} {m.group(0)} — {line.strip()[:60]}")
+    for h in tag_hits:
+        errors["E9 误标签"].append(h)
 
     # E8 log 条目数（logs/log.md）
     log_path = os.path.join(args.vault, "logs", "log.md")

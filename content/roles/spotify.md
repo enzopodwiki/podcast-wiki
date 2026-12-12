@@ -50,7 +50,7 @@ title: "Spotify"
 - **2021.10** 提议 2023-2027 词曲版税率 **10.5%**（NMPA 称史上最低）——埋下后续音乐人下架伏笔
 
 ### 2022
-- **2022.01.13** **Joe Rogan 疫情错误信息争议**爆发：270 名医护/科学家联名公开信要求 Spotify 处理；**01.26** Neil Young 率先从 Spotify 下架全部音乐（华纳支持），随后 Joni Mitchell、India Arie 等跟进；#DeleteSpotify 标签发酵
+- **2022.01.13** **Joe Rogan 疫情错误信息争议**爆发：270 名医护/科学家联名公开信要求 Spotify 处理；**01.26** Neil Young 率先从 Spotify 下架全部音乐（华纳支持），随后 Joni Mitchell、India Arie 等跟进；DeleteSpotify 话题发酵
 - **2022.01.30** Daniel Ek 声明：不做内容审查员，但会加规则、为疫情播客加免责声明；但内部信明确**不会因一个创作者改政策、节目继续保留**
 - **2022.02** 下架 **70 集**——并非因疫情言论，而是含敏感种族话题/笑话
 - **2022.02** 收购 **Podsights + Chartable**（广告归因 / 分析）

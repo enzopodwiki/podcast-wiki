@@ -34,7 +34,7 @@ JRE 是开放式长对谈：嘉宾从左翼的 Cornel West、Michael Pollan 到�
 
 ## 2022 争议：不可控的代价
 
-- **2022.01** JRE 邀请疫苗怀疑者 Robert Malone 谈 COVID，引发 Neil Young 等音乐人从 Spotify 下架音乐抗议、#DeleteSpotify 发酵；270 名医护/科学家联名要求平台处理。
+- **2022.01** JRE 邀请疫苗怀疑者 Robert Malone 谈 COVID，引发 Neil Young 等音乐人从 Spotify 下架音乐抗议、DeleteSpotify 运动发酵；270 名医护/科学家联名要求平台处理。
 - 随后 Rogan 为过往使用**种族歧视用语**道歉，Spotify 删除其大量旧单集。
 - Spotify 选择"穿针引线"：既不因一个创作者改政策、节目继续保留，又适度处理以维持"最低限度的企业公民形象"。 2024-How Joe Rogan became podcasting’s Goliath _ Nieman Journalism Lab
 
@@ -51,7 +51,7 @@ JRE 是开放式长对谈：嘉宾从左翼的 Cornel West、Michael Pollan 到�
 - **2024.11 首次明确背书特朗普**，是"播客驱动的共和党选举联盟"成形的标志；选前他获得与候选人三小时的独处式交流，却未产出对特朗普外交政策计划的任何有价值的洞察。作者的判断：播客主播的预期任务只是制作轻松娱乐，实现双方的公关互惠。
 - **生态外溢**：《Breaking Points》（Krystal Ball / Saagar Enjeti）这类看似遵循新闻协议的节目也卷入"披萨门"式解读；Rogan 孵化的 Bret Weinstein 在自己节目宣称"爱泼斯坦很可能还活着"；主播 Danny Jones 观察到与爱泼斯坦相关的内容"没有任何被压制的迹象……它跨越了整个政治光谱"。
 - **"只是个喜剧演员"辩护的失效**：作者以《每日秀》鼎盛期的 Jon Stewart 作对照——斯图尔特的玩笑被明确标识为玩笑、且会为事实性错误发更正；而 Rogan 及其"即兴后代"那里"事实主张"与"笑话"的界限无限渗透。调查显示 Rogan 被数百万人视为极其可信的新闻来源，与当年斯图尔特处境类似但影响力大出几个数量级。现状下"没有任何采取纠正行动的动机"。
-- **对平台的含义**：Rogan 几乎完全个人掌控内容（"像每天放一张 Taylor Swift 专辑"），既是平台最大资产也是最大不可控因素——2022 Malone 争议与 #DeleteSpotify 已验证过一次；本文说明这种不可控性在政治与公共信息层面的代价。 2026-How Podcasts Ruined America
+- **对平台的含义**：Rogan 几乎完全个人掌控内容（"像每天放一张 Taylor Swift 专辑"），既是平台最大资产也是最大不可控因素——2022 Malone 争议与 DeleteSpotify 运动已验证过一次；本文说明这种不可控性在政治与公共信息层面的代价。 2026-How Podcasts Ruined America
 
 ## 2026：YouTube 订阅第一的位置易主
 
