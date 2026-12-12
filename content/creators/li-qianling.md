@@ -6,6 +6,8 @@ aliases: [李倩玲, Bessie]
 role: 广告营销领军人 / 投资人 / 播客主持
 affiliation: Withinlink 碚曦投资协作体
 sources: 1
+stub: true
+description: "中国广告界与营销科技界领军人，播客 《贝望录》 主持人。台湾外省第二代，文藻外语学院毕业后赴美读传播学研究生，1990 年起入广告业（智威汤逊、传立）。"
 updated: 2026-06-03
 title: "李倩玲"
 ---

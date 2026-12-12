@@ -6,6 +6,7 @@ aliases: [Marcast]
 type_org: 播客厂牌 / 创意品牌
 country: 中国大陆
 sources: 2
+description: "由 李马克 于 2019 年秋创立的播客厂牌（北京起步，后迁南京/杭州）。两年内出品 14 档节目，2024 年起从业余副业转为全职。厂牌名 = 李马克英文名 Marc + (pod)cast。"
 updated: 2026-06-03
 title: "Marcast"
 ---

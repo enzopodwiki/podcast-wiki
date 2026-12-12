@@ -5,6 +5,7 @@ language: en
 aliases: [Pocket Casts, PocketCasts]
 country: 澳大利亚 / 美国
 sources: 1
+description: "知名泛用型播客客户端，与 Google、Apple、Spotify 瓜分播放器市场。主打强大搜索、个性化收听、精致简洁界面（受《纽约时报》《The Verge》赞赏），美国每周超 8000 万人使用。"
 updated: 2026-05-24
 title: "Pocket Casts"
 ---

@@ -6,6 +6,7 @@ aliases: [kyth, Kyth, 舒玉龙]
 role: CEO
 affiliation: 小宇宙 (即刻团队)
 sources: 4
+description: "本名舒玉龙。小宇宙 CEO。播客爱好者出身，2015 年做过第一档播客《曼联时间》（和失联十年的球迷朋友重新连接）。"
 updated: 2026-06-03
 title: "kyth"
 ---

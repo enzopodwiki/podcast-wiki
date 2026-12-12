@@ -1,11 +1,12 @@
 ---
 type: show
-markets: [china-mainland, us]
+markets: [us, china-mainland]
 language: zh
 aliases: [Steve说, Steve 说]
 host: 史秀雄 Steve
 launched: 2017-01
 sources: 1
+description: "中国大陆 心理/个人成长 向的长对谈类播客，主播 史秀雄 Steve（心理咨询师）。定位\"通过深度交流，拓展意识边界，提升自我认知的谈话类节目\"。2017 年 1 月首期，每周三更新。"
 updated: 2026-06-03
 title: "《Steve 说》"
 ---

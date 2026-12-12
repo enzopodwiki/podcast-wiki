@@ -1,9 +1,10 @@
 ---
 type: niche
-markets: [china-mainland, us]
+markets: [us, china-mainland]
 language: zh
 aliases: [青少年播客, 儿童播客, 少年播客]
 sources: 1
+description: "面向 18 岁以下受众，以非虚构内容（新闻、科学、社会议题）为主的播客垂类。全球已有一定规模，中文市场仍处于早期。"
 updated: 2026-05-20
 title: "青少年播客"
 ---

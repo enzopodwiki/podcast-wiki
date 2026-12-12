@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [喜剧播客, 脱口秀播客]
 sources: 2
+description: "中文喜剧/脱口秀播客垂类：2021 年脱口秀演员大举入场，三档头部全网播放超 1.5 亿；代表《谐星聊天会》《无聊斋》《基本无害》。"
 updated: 2026-05-24
 title: "喜剧播客"
 ---

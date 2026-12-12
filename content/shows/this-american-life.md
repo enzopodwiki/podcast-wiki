@@ -5,6 +5,7 @@ language: en
 aliases: [This American Life, TAL]
 publisher: WBEZ Chicago
 sources: 9
+description: "WBEZ Chicago 出品的长寿公共广播叙事节目，由 Ira Glass 主持。美国叙事播客的\"公共电台教父\"（the public-radio godfather of it all，"
 updated: 2026-06-11
 title: "《This American Life》"
 ---

@@ -7,6 +7,7 @@ publisher: 报导者
 platform_partner: SoundOn
 launched: 2020
 sources: 5
+description: "台湾非营利网络深度报道媒体《报导者》与播客平台SoundOn合作的新闻类播客，2020 年开播。主持人刘致昕（《报导者》副总编辑），制作人蓝婉甄，社群运营洪琴宣。"
 updated: 2026-06-21
 title: "《The Real Story》"
 ---

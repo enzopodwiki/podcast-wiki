@@ -6,6 +6,7 @@ aliases: [Byte.Coffee, ByteCoffee]
 host: MilkShake 羊
 launched: 2018
 sources: 1
+description: "中国大陆独立谈话/随想类播客，主播 MilkShake 羊（一名大学教师，业余主播）。定位\"以个人视角尝试理解世界并分享给大家\"，借光学\"低相干干涉\"比喻不同人对世界的感受叠加。计划年更约 24 期。"
 updated: 2026-06-03
 title: "Byte.Coffee"
 ---

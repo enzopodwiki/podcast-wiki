@@ -4,7 +4,8 @@ markets: [taiwan]
 language: zh
 aliases: [SoundOn, 声浪]
 country: 台湾
-sources: 10
+sources: 11
+description: "台湾的播客托管与发行平台，2019 年由顾立楷创办，2021 年初被潘杰贤 Turn Capital 收购。台湾首家发布本土 Podcast 调查报告的平台，"
 updated: 2026-05-28
 title: "SoundOn"
 ---

@@ -6,6 +6,7 @@ aliases: [Wondery]
 country: 美国
 status: 已被拆分（2025.08）
 sources: 5
+description: "美国商业播客工作室，以《Dirty John》《Dr. Death》《The Shrink Next Door》等真实犯罪/调查类节目著称。曾是叙事播客最商业成功的工作室之一。"
 updated: 2026-06-06
 title: "Wondery"
 ---

@@ -6,6 +6,7 @@ aliases: [Serial]
 launched: 2014-10
 publisher: This American Life (S1) / Serial Productions (later)
 sources: 2
+description: "2014 年 10 月由《This American Life》衍生制作的真实犯罪叙事播客，主持人 Sarah Koenig。这一档节目开启了美国叙事播客的黄金十年。"
 updated: 2026-05-21
 title: "《Serial》"
 ---

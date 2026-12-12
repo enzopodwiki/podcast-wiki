@@ -8,6 +8,7 @@ type_org: 播客厂牌 + 电商 + 线下活动主办
 launched: 2017
 founders: [相征, Miya]
 sources: 2
+description: "相征与妻子 Miya 于 2017 年创立的公司，是《大内密谈》的运营主体。\"深夜谈谈\"这个名字由 Miya 取。"
 updated: 2026-05-20
 title: "深夜谈谈"
 ---

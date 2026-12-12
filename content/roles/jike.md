@@ -5,6 +5,7 @@ language: zh
 aliases: [即刻, Jike]
 country: 中国大陆
 sources: 3
+description: "中国大陆社区类产品，创始人叶锡东（网名\"瓦恁\"，人称\"瓦总\"）。2015 年当选极客公园\"年度创新产品\"。作为 小宇宙 的母公司，"
 updated: 2026-06-11
 title: "即刻"
 ---

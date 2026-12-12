@@ -6,6 +6,8 @@ aliases: [于婉莹, 婉莹]
 role: 播客主理人
 affiliation: 《博物志》《HPUP》
 sources: 2
+stub: true
+description: "中文播客圈罕见的学术背景主播，\"海派播客\"代表人物之一。主理 《博物志》（关于博物馆的陪伴型播客）与 《HPUP》（哈利波特与未命名播客计划），早期还与朋友做过自娱自乐的《不会聊》。"
 updated: 2026-06-03
 title: "于婉莹"
 ---

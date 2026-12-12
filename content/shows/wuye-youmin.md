@@ -6,6 +6,7 @@ aliases: [无业游民, 无业游民播客]
 host: 戚振宇、科长、吕太阳、阿彬
 launched: 2018
 sources: 1
+description: "以 自我探索 / 从个人切入公共议题 为内核的谈话类播客，官网 theue.me。由 戚振宇（振宇）、科长、吕太阳、阿彬四位主播主持，"
 updated: 2026-06-03
 title: "《无业游民》"
 ---

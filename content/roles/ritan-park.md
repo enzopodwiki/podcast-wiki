@@ -7,6 +7,7 @@ country: 中国大陆
 type_org: 播客厂牌 + 整合营销平台
 launched: 2016
 sources: 3
+description: "中国大陆最有影响力的独立播客厂牌之一。起源是同名播客节目，现已发展为声音内容垂直整合营销平台。"
 updated: 2026-05-21
 title: "日谈公园"
 ---

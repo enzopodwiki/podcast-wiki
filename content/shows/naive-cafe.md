@@ -8,6 +8,7 @@ producer: 叶莺
 publisher: 理想国（Naive理想国咖啡馆）
 launched: 2020-03
 sources: 4
+description: "文化品牌理想国出品的泛文化对谈播客，定位\"咖啡馆里的文化沙龙\"——把线下咖啡店里的文化对谈搬到听众耳边。2020 年 3 月上线，是北京国贸郎园\"Naive理想国\"实体咖啡馆的品牌播客。"
 updated: 2026-06-05
 title: "《Naive咖啡馆》"
 ---

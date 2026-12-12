@@ -6,6 +6,7 @@ aliases: [Anyway.FM, Anyway.FM 设计杂谈, AnywayFM]
 host: JJ（JJYing）、Leon（leongao）
 launched: 2015
 sources: 1
+description: "中国大陆 视觉/UI 设计垂类 的代表性独立播客，2015 年由两位资深 UI 设计师 JJ 与 Leon 业余创办，双周更新。"
 updated: 2026-06-03
 title: "Anyway.FM 设计杂谈"
 ---

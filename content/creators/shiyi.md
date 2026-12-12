@@ -6,6 +6,8 @@ aliases: [拾壹, 拾壹_GhostSay]
 role: 播客主播 / 音频内容制作
 affiliation: 声动活泼
 sources: 1
+stub: true
+description: "音乐播客主播、职业播客人。出生于台湾、小学时随经商的父亲迁居苏州昆山，自称\"半个台湾人半个大陆人\"；前虾米音乐专栏作者，深受台湾广播人马世芳影响。"
 updated: 2026-06-03
 title: "拾壹"
 ---

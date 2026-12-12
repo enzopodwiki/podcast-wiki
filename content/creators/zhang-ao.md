@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [张奥, Zhang Ao]
 sources: 1
+description: "旅美华人新闻播客创作者。前广播电台记者（体育+财经，国内从业 11 年），赴美读研（公共政策）后转行，现为某美国海上风电公司 Business Development 总监。"
 updated: 2026-05-20
 title: "张奥"
 ---

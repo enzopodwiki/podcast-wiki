@@ -4,6 +4,8 @@ markets: [china-mainland]
 language: zh
 aliases: [设计播客, 设计类播客]
 sources: 1
+stub: true
+description: "以视觉/UI/字体排印等 设计 为主题的播客垂类，在中文播客里属小众但有稳定核心受众的专业垂类。"
 updated: 2026-06-03
 title: "设计播客"
 ---

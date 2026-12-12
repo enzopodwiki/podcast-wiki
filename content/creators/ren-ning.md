@@ -4,6 +4,8 @@ markets: [china-mainland]
 language: zh
 aliases: [任宁]
 sources: 2
+stub: true
+description: "《迟早更新》 与 《提前怀旧》 主播，ONES Ventures 管理合伙人。典型\"海派主播\"：曾在美国、日本、澳大利亚等多国游学，VC 从业者背景，播客是其表达多元文化视角的工具。"
 updated: 2026-06-03
 title: "任宁"
 ---

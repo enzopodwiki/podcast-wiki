@@ -6,6 +6,7 @@ aliases: [Connie Walker]
 role: 调查记者 / 主持人
 affiliation: 原 CBC → Gimlet/Spotify → Toronto Metropolitan University
 sources: 1
+description: "加拿大克里族（Cree）调查记者，长期专注原住民议题。代表作《Stolen》系列的第二季《Surviving St. Michael's》同时获得 Pulitzer + Peabody（2023）——…"
 updated: 2026-05-19
 title: "Connie Walker"
 ---

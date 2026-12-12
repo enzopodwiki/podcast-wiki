@@ -3,7 +3,8 @@ type: niche
 markets: [china-mainland, taiwan]
 language: zh
 aliases: [性别播客, 女性播客, 酷儿播客]
-sources: 8
+sources: 9
+description: "以性别议题、女性视角或酷儿文化为核心的播客垂类。在中文播客生态中，女性主播和性别话题播客的数量与能见度之间长期存在落差。"
 updated: 2026-05-25
 title: "性别 / 女性播客"
 ---

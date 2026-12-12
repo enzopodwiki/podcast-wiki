@@ -4,6 +4,8 @@ markets: [china-mainland]
 language: zh
 aliases: [晚点, 晚点 LatePost, LatePost]
 sources: 1
+stub: true
+description: "中文科技商业深度报道媒体，长期关注大公司、创业公司、AI、资本和组织变化，报道信息密度很高，是中文科技商业报道里比较特殊的存在。"
 updated: 2026-06-29
 title: "晚点 LatePost"
 ---

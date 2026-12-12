@@ -5,6 +5,7 @@ language: en
 aliases: [Pushkin Industries, Pushkin]
 country: 美国
 sources: 1
+description: "美国精品播客 + 有声书制作公司，2018 年底由政治记者 Jacob Weisberg（Slate 前董事长/总编）与畅销书作家 Malcolm Gladwell（《引爆点》《异类》作者）共同创办。"
 updated: 2026-05-24
 title: "Pushkin Industries"
 ---

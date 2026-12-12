@@ -4,6 +4,8 @@ markets: [taiwan]
 language: zh
 aliases: [林齐晧, Lin Qihao]
 sources: 1
+stub: true
+description: "台湾播客创作者，《转角国际》主编。广播电台节目制作人出身，日文读者，深耕日本社会与非裔美国人议题。2016 年 9 月加入转角国际并开启《重磅广播》，是台湾最早做中文新闻播客的先行者之一。"
 updated: 2026-05-20
 title: "林齐晧"
 ---

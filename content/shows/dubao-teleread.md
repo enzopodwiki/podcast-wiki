@@ -6,6 +6,8 @@ aliases: [读报 teleread, teleread, 读报]
 host: 四楼
 launched: 2021-08-17
 sources: 1
+stub: true
+description: "中国大陆 英文外刊阅读分享 / 声音策展 播客，主播 四楼（前媒体记者→自由撰稿人→准备出国读书）。2021 年 8 月 17 日上线，截至 2026 小宇宙订阅 1.8 万。"
 updated: 2026-06-06
 title: "《读报 teleread》"
 ---

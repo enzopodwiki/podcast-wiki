@@ -5,6 +5,7 @@ language: zh
 aliases: [微博, Weibo]
 country: 中国大陆
 sources: 1
+description: "中国最大的社交媒体平台之一，2023 年底上线音频功能、2024 年高调入局播客赛道——但首份成绩单\"并不好看\"。"
 updated: 2026-05-25
 title: "微博"
 ---

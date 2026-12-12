@@ -6,6 +6,7 @@ aliases: [喷嚏, Penti Podcast]
 host: 竹子, 韩夏
 launched: 2017
 sources: 1
+description: "生活类播客。竹子（国内初代 Vlogger）与韩夏（独立导演）的私聊录音——两位北方女性，\"来自中国北方的两匹母狼\"，从个人生活、身体、感情、职业挫折讲到 girl power，不设禁忌，"
 updated: 2026-05-20
 title: "《喷嚏》"
 ---

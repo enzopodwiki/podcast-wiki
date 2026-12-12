@@ -6,6 +6,8 @@ aliases: [戚振宇, 振宇]
 role: 媒体人 / 播客主播
 affiliation: 无业游民
 sources: 1
+stub: true
+description: "播客 《无业游民》 的发起主播，曾做过一段\"真无业游民\"，后在一间媒体 NGO 工作。文字媒体背景出身，2018 年辞职后转向播客这一\"更立体的表达形式\"。"
 updated: 2026-06-03
 title: "戚振宇"
 ---

@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [谐星聊天会]
 sources: 3
+description: "中国大陆头部喜剧/脱口秀类播客。"
 updated: 2026-05-24
 title: "《谐星聊天会》"
 ---

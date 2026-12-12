@@ -6,6 +6,8 @@ aliases: [时差, 时差in-betweenness, 时差 in-betweenness]
 host: 郭婷, 张晨晨, 林垚, 李翰伦
 launched: 2021
 sources: 1
+stub: true
+description: "学术类播客，以学术视角探讨种族主义、性别研究等社会议题。四位主播均为海外华人学者，分布于全球不同时区——\"时差\"既是主播们跨越的物理距离，也隐喻跨文化与学术边界的对话。"
 updated: 2026-05-20
 title: "《时差》"
 ---

@@ -4,6 +4,7 @@ markets: [us]
 language: zh
 aliases: [Podcast Landscape, Sounds Profitable年度报告, The Podcast Landscape]
 sources: 4
+description: "Sounds Profitable + Signal Hill Insights 联合出品的美国播客年度受众研究。与 Edison Research 《The Infinite Dial》 互补：两者…"
 updated: 2026-10-01
 title: "The Podcast Landscape 历年报告（2023-2026）"
 ---

@@ -6,7 +6,8 @@ aliases: [小宇宙, 小宇宙 App, Xiaoyuzhou]
 country: 中国大陆
 launched: 2020
 parent: 即刻 (Jike)
-sources: 20
+sources: 21
+description: "中国大陆的播客 App，2020 年由即刻团队推出。结束了喜马拉雅/蜻蜓 FM 长期主导的\"泛音频\"时代，让\"播客\"在中文语境里有了独立姓名。 产品负责人、现任 CEO kyth、前 COO 陈临风。"
 updated: 2026-06-05
 title: "小宇宙"
 ---

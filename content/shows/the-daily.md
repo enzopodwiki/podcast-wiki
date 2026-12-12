@@ -7,6 +7,7 @@ publisher: The New York Times
 host: Michael Barbaro
 launched: 2017-02-01
 sources: 3
+description: "美国新闻日播播客，《纽约时报》出品。2017 年 2 月上线，主持人 Michael Barbaro（前 NYT 记者）。"
 updated: 2026-06-05
 title: "The Daily"
 ---

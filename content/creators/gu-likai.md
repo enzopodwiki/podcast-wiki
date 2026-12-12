@@ -4,6 +4,8 @@ markets: [taiwan]
 language: zh
 aliases: [顾立楷, 顧立楷]
 sources: 1
+stub: true
+description: "SoundOn 创办人。台湾 Podcast 元年（2020）最核心的平台建设者之一。"
 updated: 2026-06-04
 title: "顾立楷"
 ---

@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [杨侃, 杨毅电台, 杨毅侃球, 杨毅]
 sources: 2
+description: "《杨侃｜杨毅电台》——资深篮球解说、《体坛周报》副主编兼篮球部主任 杨毅 于 2020.09.28 在喜马拉雅上线的体育播客，是中国体育内容里现象级的播客产品，"
 updated: 2026-06-06
 title: "杨侃"
 ---

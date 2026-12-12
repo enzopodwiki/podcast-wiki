@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [三明治, Sanmingzhi, China30s, 若有所播, Soundwich]
 sources: 15
+description: "非虚构写作平台，创始人李梓新。在中文播客行业早期（2020-2022），通过旗下专栏「若有所播」产出大量创作者访谈与行业研究，"
 updated: 2026-05-24
 title: "三明治（Sanmingzhi）"
 ---

@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [张奥同学, Zhang Ao Tongxue, 倾听全球]
 sources: 1
+description: "面向大陆听众的海外华人独立国际新闻播客。创作者张奥（旅美广播记者出身）一人之力日更，2019 年至今已超 1000 集，是中文播客圈极稀缺的持续日更新闻播客。前身为《倾听全球》（张奥在国内工作期间）。"
 updated: 2026-05-20
 title: "《张奥同学》"
 ---

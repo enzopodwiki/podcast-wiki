@@ -1,9 +1,10 @@
 ---
 type: show
-markets: [china-mainland, us]
+markets: [us, china-mainland]
 language: mixed
 aliases: [硅谷101, Silicon Valley 101]
 sources: 1
+description: "媒体人泓君（刘泓君）创办的科技商业播客，连接美国本土与中国科技互联网/AI 领域，是\"专业媒体人转型播客\"的代表案例。"
 updated: 2026-05-25
 title: "《硅谷101》"
 ---

@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [爱哲, 寇爱哲, Aizhe]
 sources: 2
+description: "《故事FM》创始人 / 主播。记者出身，\"一个收集故事的人\"。在中国大陆没有公共广播机构（类似 NPR）的环境下，试图用播客建立一个\"让团队舒适地做自己喜欢的事\"的叙事音频机构。"
 updated: 2026-05-20
 title: "寇爱哲（爱哲）"
 ---

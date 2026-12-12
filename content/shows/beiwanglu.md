@@ -6,6 +6,7 @@ aliases: [贝望录]
 host: 李倩玲 Bessie
 launched: 2019-07
 sources: 1
+description: "中国大陆头部 广告/营销/商业 谈话播客，主持人 李倩玲 Bessie（广告营销界领军人）+ 联合主持刘雨静 Jennie。"
 updated: 2026-06-03
 title: "《贝望录》"
 ---

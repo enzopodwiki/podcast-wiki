@@ -6,6 +6,7 @@ aliases: [说故事的人, 说故事的人, OurStories.fm]
 host: 范琪斐
 launched: 2021
 sources: 2
+description: "由资深媒体人范琪斐主持的台湾叙事播客（OurStories.fm）。以人物访谈为核心，记录台湾庶民故事，以及在台湾生活的多元人群（西藏人、香港人、外籍人士等）。定位是范琪斐写给台湾的情书。"
 updated: 2026-05-29
 title: "《说故事的人》"
 ---

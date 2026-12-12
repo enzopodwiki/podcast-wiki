@@ -6,6 +6,8 @@ aliases: [三好坏男孩, FCNS, 非常难受]
 host: 三好坏男孩
 launched: ~2017
 sources: 1
+stub: true
+description: "泛生活/文化播客，旗下设有厂牌 F.C.N.S「非常难受」，是早期中文播客中商业化路径最为丰富的节目之一——从播客延伸为品牌生态系。"
 updated: 2026-05-20
 title: "《三好坏男孩》"
 ---

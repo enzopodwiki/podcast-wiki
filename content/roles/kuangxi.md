@@ -9,6 +9,7 @@ aliases:
 country: 中国大陆（上海）
 type_org: 线下播客活动
 sources: 1
+description: "中国大陆最具影响力的线下播客节之一，关雅荻发起。复旦《对话的力量》报告将其作为\"社会创新\"案例深度分析。"
 updated: 2026-06-01
 title: "狂喜播客节"
 ---

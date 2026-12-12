@@ -6,6 +6,7 @@ aliases: [Pablo Torre Finds Out, 巴勃罗·托雷揭秘]
 host: Pablo Torre
 launched: 2023
 sources: 2
+description: "美国 体育调查 视频播客，主播 Pablo Torre，由 Meadowlark Media（前 ESPN 总裁 John Skipper 与 Dan Le Batard 创办）制作、"
 updated: 2026-06-06
 title: "Pablo Torre Finds Out"
 ---

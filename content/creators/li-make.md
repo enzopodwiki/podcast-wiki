@@ -6,6 +6,7 @@ aliases: [李马克, Marc Lee]
 role: 播客厂牌创始人 / 品牌策划
 affiliation: Marcast
 sources: 2
+description: "播客厂牌 Marcast 创始人（英文名 Marc Lee）。山西太原人，品牌策划/设计出身（曾任一家设计公司合伙人，2016–2019 做品牌策划），先后在北京、南京、杭州。"
 updated: 2026-06-03
 title: "李马克"
 ---

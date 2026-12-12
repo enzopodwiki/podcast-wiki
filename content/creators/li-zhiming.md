@@ -6,6 +6,7 @@ aliases: [李志明, 李叔]
 role: 播客创业者 / 内容孵化者
 affiliation: 日谈公园
 sources: 2
+description: "日谈公园创始人，从 2013 年开始做播客，几乎经历了整个中文播客从发轫到蓬勃的历程。"
 updated: 2026-05-20
 title: "李志明（李叔）"
 ---

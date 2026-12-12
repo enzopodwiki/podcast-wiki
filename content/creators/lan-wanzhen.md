@@ -9,6 +9,8 @@ aliases:
 role: 制作人 / 配乐 / 后期
 affiliation: 报导者（原 SoundOn）
 sources: 1
+stub: true
+description: "《The Real Story》制作人，背景是广播节目制作。曾在SoundOn担任原创播客《人渣文本特急开讲》的制作人，2019 年录制该节目时认识刘致昕，"
 updated: 2026-05-19
 title: "蓝婉甄"
 ---

@@ -1,9 +1,10 @@
 ---
 type: creator
-markets: [taiwan, us]
+markets: [us, taiwan]
 language: zh
 aliases: [范琪斐, Fan Qi-fei]
 sources: 2
+description: "资深媒体人 / 播客主持人。驻美特派记者逾 20 年，2018 年回台后转型自媒体，主持多个新媒体频道，其中叙事播客《说故事的人》是她在台湾播客圈的代表作。"
 updated: 2026-05-29
 title: "范琪斐"
 ---

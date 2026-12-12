@@ -7,6 +7,7 @@ ended: 2024-04
 publisher: Gimlet → Spotify Studios
 host: Connie Walker
 sources: 1
+description: "Connie Walker 主持的调查类叙事播客，关注被失踪和被谋杀的原住民议题。从 CBC《Missing & Murdered》延续而来，加盟Gimlet后正式定名为《Stolen》。"
 updated: 2026-05-19
 title: "《Stolen》"
 ---

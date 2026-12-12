@@ -6,6 +6,7 @@ launched: 2024
 host: Evan Ratliff
 publisher: 独立（S1）/ Kaleidoscope（S2）
 sources: 1
+description: "Evan Ratliff 2024 年发起的实验性独立播客，关于人工智能。被 Eric Benson 定位为\"叙事播客后崩塌时代的模板\"。"
 updated: 2026-05-19
 title: "《Shell Game》"
 ---

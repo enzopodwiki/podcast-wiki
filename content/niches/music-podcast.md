@@ -1,9 +1,10 @@
 ---
 type: niche
-markets: [china-mainland, us]
+markets: [us, china-mainland]
 language: zh
 aliases: [音乐播客, 音乐类播客]
 sources: 6
+description: "以 音乐赏析、分享、乐评 为核心的播客垂类，承接传统音乐广播的衣钵，强调主播的品味与\"用音乐和人对话连结\"的心情。"
 updated: 2026-06-11
 title: "音乐播客"
 ---

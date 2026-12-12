@@ -5,6 +5,7 @@ language: zh
 aliases: [荔枝 FM, 荔枝, Lizhi]
 country: 中国大陆
 sources: 4
+description: "中国大陆音频平台。原名\"荔枝 FM\"，后去 FM 化简称\"荔枝\"，走向语音直播 UGC 赛道（而非播客订阅）。"
 updated: 2026-05-25
 title: "荔枝"
 ---

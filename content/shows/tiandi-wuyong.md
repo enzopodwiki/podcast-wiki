@@ -7,6 +7,8 @@ host: 3000老师
 publisher: 日谈公园
 launched: 2019-末至2020-初
 sources: 1
+stub: true
+description: "日谈公园孵化的播客，以日本文化为核心，由\"3000老师\"主持——他是日谈的资深嘉宾，拥有广阔业内资源，但没有独立 IP 的流量基础。"
 updated: 2026-05-20
 title: "《天地无用》"
 ---

@@ -4,6 +4,8 @@ markets: [taiwan]
 language: zh
 aliases: [杨贵智, 楊貴智, Roy]
 sources: 2
+stub: true
+description: "法律白话文运动站长，《法客电台》主持人；《法律白话文运动》社群总编刘珞亦 Roy（aka 宪法补教名师陆伯言）为同一机构成员。"
 updated: 2026-06-04
 title: "杨贵智"
 ---

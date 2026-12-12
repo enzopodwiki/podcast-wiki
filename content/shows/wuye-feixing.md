@@ -7,6 +7,7 @@ host: VC
 publisher: Marcast
 launched: 2012
 sources: 3
+description: "中国大陆 旅行/城市/人文 沉浸式播客，主播 VC（纪录片编导，现 Marcast 内容总监）。是 Marcast 旗下旗舰、也是第一档加入的节目。"
 updated: 2026-06-11
 title: "《午夜飞行》"
 ---

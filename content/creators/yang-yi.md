@@ -4,6 +4,7 @@ markets: [china-mainland, taiwan]
 language: zh
 aliases: [杨一, Yang Yi]
 sources: 5
+description: "中文播客行业早期推动者，JustPod 联合创始人，《端闻》前音频总监（端传媒）。PodFest China 联合创始人。播客一下（JustPod 旗下行业媒体）前主编。"
 updated: 2026-06-04
 title: "杨一"
 ---

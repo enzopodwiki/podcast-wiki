@@ -6,6 +6,8 @@ aliases: [郝海龙, 海龙]
 role: 教师 / 译者 / 播客主播 / 业余作家
 affiliation: 比特新声
 sources: 1
+stub: true
+description: "移居堪培拉的教师（从事 GRE/SAT 等出国考试教学产品研发，讲授修辞与逻辑、曾备课\"批判性思维\"），乔治·奥威尔《动物庄园》译者，业余作家（完成长篇小说《少年阿珵》，"
 updated: 2026-06-03
 title: "郝海龙"
 ---

@@ -1,12 +1,13 @@
 ---
 type: show
-markets: [china-mainland, us]
+markets: [us, china-mainland]
 language: zh
 aliases: [声东击西]
 host: 徐涛
 publisher: 声动活泼
 launched: 2016
 sources: 2
+description: "徐涛主持、声动活泼旗舰播客。在复旦《对话的力量》报告中被定位为\"准专业\"内容生产机制的代表节目之一。"
 updated: 2026-05-20
 title: "《声东击西》"
 ---

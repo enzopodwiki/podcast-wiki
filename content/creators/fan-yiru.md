@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [梵一如, 梵叔, Fan Yiru]
 sources: 1
+description: "播客圈老将，番薯剥壳工作室创始人，2013 年起做播客，同时从事文娱投资。前《第一财经日报》记者。主创六档播客节目；以倡导在地化（local/dialect podcasts）和反对热点追逐著称。"
 updated: 2026-05-20
 title: "梵一如"
 ---

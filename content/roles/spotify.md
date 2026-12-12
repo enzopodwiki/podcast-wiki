@@ -5,6 +5,7 @@ language: en
 aliases: [Spotify]
 country: 美国（瑞典背景）
 sources: 14
+description: "全球最大音乐+播客平台。2019 年起以巨资收购方式进入播客自制业务，总投入超 10 亿美元（Gimlet/Anchor/Parcast/The Ringer + Joe Rogan/奥巴马/Mark…"
 updated: 2026-10-01
 title: "Spotify"
 ---
@@ -64,7 +65,7 @@ title: "Spotify"
 - **2023.09** WSJ 复盘"**10 亿美元赌局**"：总投入超 $10 亿（$2.86 亿买两家工作室、独家节目每集 $25 万+、奥巴马/哈里梅根各 $2000万+、Kim Kardashian 等）；2023 上半年亏 €5.27 亿
 - **2023.12** 砍掉 Connie Walker《[[shows/stolen|Stolen]]》；**第三轮裁员 1500 人（17%）**；ValueAct 入股施压降本
 - **2023 Q3** 公司一年半来**首次季度盈利**；总营收 €34 亿（+11% YoY）、广告 €4.47 亿（+16%）；CFO 称播客业务"从一年前的大拖累，到现在的小拖累，很快将转为正贡献"——预计 2024 年盈亏平衡
-- 2023-Spotify is getting closer to podcast profitability, according to Q3 earnings - Digiday 2023-Spotify’s $1 Billion Podcast Bet Turns Into a Serial Drama - WSJ 2023-Spotify宣布裁員17％，1500人恐丟飯碗！Spotify付費突破2億大關，為何還是在虧？
+- 2023-Spotify is getting closer to podcast profitability, according to Q3 earnings - Digiday 2023-Spotify’s USD 1 Billion Podcast Bet Turns Into a Serial Drama - WSJ 2023-Spotify宣布裁員17％，1500人恐丟飯碗！Spotify付費突破2億大關，為何還是在虧？
 
 ### 2024
 - 与 **Joe Rogan 续约 $250M**（非独家）——砍 Gimlet 后续约 Joe Rogan，被业界视为"再清楚不过的信号"：对话型节目赢，叙事播客输
@@ -77,7 +78,7 @@ title: "Spotify"
 
 ### 2025
 - **2025.01** **Premium 会员免广告看视频播客**（美/英/澳/加上线，如《Joe Rogan》《Anything Goes》）——保留主播口播、去掉插入广告，与 YouTube 差异化
-- **邀请纯 YouTuber 入驻抢眼球**：把只有视频、没有播客的 YouTube 博主请进 Spotify 播客页——美食博主 **Nick DiGiovanni** 原封搬运热门视频后登顶 **Spotify 美区艺术类播客榜第一**；游戏直播博主 **JackSepticEye**、旅游博主 **Ryan Trahan** 亦名列前茅。不追求独家，只为培养"在 Spotify 也能看视频"的用户印象、曲线促增长。
+- **邀请纯 YouTuber 入驻抢眼球**：把只有视频、没有播客的 YouTube 博主请进 Spotify 播客页——美食博主 **Nick DiGiovanni** 原封搬运热门视频后登顶 **Spotify 美区艺术类播客榜第一**；游戏直播博主 **JackSepticEye**、旅游博主 **Ryan Trahan** 亦名列前茅。不追求独家，只为培养"在 Spotify 也能看视频"的用户印象、曲线促增长。 2025-视频播客
 - **围墙花园策略复盘（新闻实验室）**：Spotify 花数年 >$10 亿建播客围墙花园（想做"音频界 Netflix"），名人独家（梅根哈里/奥巴马/金卡戴珊）多为开局火爆后收听走低；JRE、Call Her Daddy、Emma Chamberlain《Anything Goes》等头部独家**到期后立刻回归或入驻 YouTube**。结论：Spotify 做到了"把播客引入 + 让人在站内听"，但**没真正从对手处留住用户**，真正的病毒式增长发生在围墙外的算法互联网。前 Spotify 高管 Max Cutler："未来的播客将以多媒介、多平台形式存在，与 YouTube 上的深夜秀无限接近。" 2025-视频播客
 - 2025-不得不视频化的播客，还是播客吗？
 
@@ -159,7 +160,7 @@ Daniel Ek："**正在变成全是视频，挺讽刺的**……5 年前你说人�
 - 2020-从疫情到 Spotify，这份 2020 播客 “半年报” 请收好
 - 2022-Spotify 成也播客，“败” 也播客？
 - 2023-Spotify is getting closer to podcast profitability, according to Q3 earnings - Digiday
-- 2023-Spotify’s $1 Billion Podcast Bet Turns Into a Serial Drama - WSJ
+- 2023-Spotify’s USD 1 Billion Podcast Bet Turns Into a Serial Drama - WSJ
 - 2023-Spotify宣布裁員17％，1500人恐丟飯碗！Spotify付費突破2億大關，為何還是在虧？
 - 2024-Spotify Takes Aim at YouTube in Battle for Podcasts
 - 2025-视频播客

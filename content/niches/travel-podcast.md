@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [旅游播客, 文旅播客]
 sources: 2
+description: "以旅行体验、异地文化、探险故事为核心内容的播客垂类。在中文播客生态中，旅行类播客凭借音频媒介独特的沉浸感，与短视频旅行内容形成差异化竞争。"
 updated: 2026-06-06
 title: "旅行播客"
 ---

@@ -6,6 +6,7 @@ aliases: [播客公社, 播客志]
 type_org: 播客社区组织 / 行业媒体
 founder: 老袁
 sources: 4
+description: "中国大陆早期播客社区组织，由 老袁 创立。旗下运营行业媒体「播客志」，持续记录中文播客生态。"
 updated: 2026-05-24
 title: "播客公社"
 ---

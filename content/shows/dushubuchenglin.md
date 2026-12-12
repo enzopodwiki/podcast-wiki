@@ -5,6 +5,8 @@ language: zh
 aliases: [独树不成林]
 host: 仲树
 sources: 1
+stub: true
+description: "仲树 主持的单口播客。复旦《对话的力量》报告\"美国大选\"案例三档播客之一，代表学术性\"准专业\"播客——主播在美国高校做政治哲学讲师。"
 updated: 2026-05-19
 title: "《独树不成林》"
 ---

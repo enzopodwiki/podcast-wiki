@@ -6,6 +6,8 @@ aliases: [程曼祺]
 role: 科技商业记者 / 播客主播
 affiliation: 晚点 LatePost
 sources: 1
+stub: true
+description: "《晚点 LatePost》科技商业记者，播客 《晚点聊 LateTalk》 主创。把《晚点》长期对科技公司、AI、产业变化和商业人物的报道与观察，延伸到长对话这一内容形态里。"
 updated: 2026-06-29
 title: "程曼祺"
 ---

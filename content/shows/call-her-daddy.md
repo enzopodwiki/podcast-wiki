@@ -5,6 +5,7 @@ language: en
 aliases: [Call Her Daddy]
 host: Alex Cooper
 sources: 9
+description: "Alex Cooper 主持的美国头部对话 / 生活方式播客，2024 年居 Edison Podcast Metrics 全美 第 7。"
 updated: 2026-06-11
 title: "Call Her Daddy"
 ---

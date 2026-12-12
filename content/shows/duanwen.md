@@ -6,6 +6,7 @@ aliases: [端闻, Duanwen, 端传媒播客]
 publisher: 端传媒
 launched: 2024
 sources: 1
+description: "端传媒出品的音频新闻播客，对标《The Daily》，定位为填补中文播客市场\"独立、无审查音频新闻\"的空白。音频总监杨一（JustPod 联合创始人）主导策划，制作人陈莉雅（前《一手故事》）主导制作。"
 updated: 2026-06-21
 title: "《端闻》"
 ---

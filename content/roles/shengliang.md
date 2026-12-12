@@ -6,6 +6,8 @@ aliases: [声量, 声量播客节]
 country: 中国大陆
 type_org: 线下播客节
 sources: 1
+stub: true
+description: "中国大陆大型线下播客节之一，主办方为深夜谈谈团队（核心成员相征、梵一如等）。"
 updated: 2026-05-19
 title: "声量 (播客节)"
 ---

@@ -5,6 +5,8 @@ language: zh
 aliases: [吴怼怼]
 role: 媒体人 / 行业观察者 / 前音频行业从业者
 sources: 1
+stub: true
+description: "中国大陆媒体人和行业观察者，曾任蜻蜓 FM市场部成员（2015 年从澎湃新闻跳槽过去）。其同名公众号\"吴怼怼\"是中文互联网行业的长期观察来源。"
 updated: 2026-05-19
 title: "吴怼怼"
 ---

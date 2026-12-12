@@ -6,6 +6,8 @@ aliases: [史秀雄, Steve, Steve Shi]
 role: 心理咨询师 / 播客主播 / 作家
 affiliation: 《Steve 说》
 sources: 2
+stub: true
+description: "心理咨询师、心理学科普作者，长对谈播客 《Steve 说》 主播。多伦多大学心理学本科 + 社工硕士，2012 年起做独立心理学工作者，心理咨询时数 3000+ 小时。"
 updated: 2026-06-11
 title: "史秀雄"
 ---

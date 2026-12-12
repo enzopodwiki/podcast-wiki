@@ -7,6 +7,8 @@ country: 中国大陆
 launched: 2016
 status: 早已沉默
 sources: 1
+stub: true
+description: "果壳姬十三 2016 年推出的语音知识付费产品。打响了声音网红的第一枪，但只承担了\"拉开知识付费大幕\"的角色，红利被得到承接。"
 updated: 2026-05-19
 title: "分答"
 ---

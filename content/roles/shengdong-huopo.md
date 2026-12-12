@@ -1,6 +1,6 @@
 ---
 type: label
-markets: [china-mainland, us]
+markets: [us, china-mainland]
 language: zh
 aliases: [声动活泼, ShengDong HuoPo]
 type_org: 播客厂牌 / 音频制作公司
@@ -9,6 +9,7 @@ founders: [徐涛, 丁教]
 investor: 光涧实验室（前豌豆荚团队）
 team_size: 8（2020）
 sources: 5
+description: "2019 年 3 月由徐涛与合伙人丁教创立的独立播客音频制作公司。定位：通过声音讲述商业故事，\"为人们带来启发而不仅仅是知识\"。"
 updated: 2026-06-06
 title: "声动活泼"
 ---

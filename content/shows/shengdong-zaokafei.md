@@ -7,6 +7,7 @@ host: Mengyi（制作人）
 publisher: 声动活泼
 launched: 2021-07
 sources: 2
+description: "声动活泼出品的\"充满新鲜咖啡气息\"的资讯短播客，2021.07.12 首期上线，每周一、三、五早间更新、单期 15 分钟、聚焦最新商业科技。"
 updated: 2026-06-06
 title: "《声动早咖啡》"
 ---

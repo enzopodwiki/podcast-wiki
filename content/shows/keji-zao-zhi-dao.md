@@ -1,12 +1,13 @@
 ---
 type: show
-markets: [china-mainland, us]
+markets: [us, china-mainland]
 language: zh
 aliases: [科技早知道, 硅谷早知道]
 host: 徐涛
 publisher: 声动活泼
 launched: ~2016（在 36Kr 时期开始）
 sources: 3
+description: "徐涛主持、声动活泼旗下，聚焦科技前沿与热门话题的播客节目。原名《硅谷早知道》，后改用现名（2021 年行业访谈中已称《科技早知道》，2024 年厂牌报道沿用）。"
 updated: 2026-06-11
 title: "《科技早知道》"
 ---

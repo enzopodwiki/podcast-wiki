@@ -6,6 +6,7 @@ aliases: [Gimlet, Gimlet Media]
 country: 美国
 status: 已关闭（2023.06）
 sources: 2
+description: "美国精品播客制作公司，2014 年由 Alex Blumberg、Matt Leiber 共同创立。以高制作水准的叙事类节目著称（如《Reply All》《StartUp》）。"
 updated: 2026-05-24
 title: "Gimlet"
 ---

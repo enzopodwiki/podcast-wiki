@@ -5,6 +5,7 @@ language: en
 aliases: [Apple Podcasts, 苹果播客, iTunes Podcasts, Podcasts App]
 country: 美国
 sources: 10
+description: "播客生态的奠基性分发渠道。\"Podcast\" 一词本身就是 iPod + Broadcast 的组合，深深打上苹果烙印。长期以\"佛系\"的纯分发者姿态守护着播客的开放生态，"
 updated: 2026-10-01
 title: "Apple Podcasts（苹果播客）"
 ---

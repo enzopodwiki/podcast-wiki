@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [搞钱女孩]
 sources: 1
+description: "中国大陆\"商业财经 × 女性\"播客代表，几乎\"见证了整个播客行业的蓬勃发展\"。定位\"普通人能借鉴的财富密码\"，赶上了 2023-2024 的行业风口。"
 updated: 2026-06-06
 title: "《搞钱女孩》"
 ---

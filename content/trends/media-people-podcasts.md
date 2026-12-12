@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [媒体人播客化, 专业提问者播客化, 媒体人重做播客]
 sources: 1
+description: "这一轮进入播客的人变了：不只是传统音频主播、脱口秀演员、知识付费讲师或品牌自播团队，更有一批原本在媒体、商业报道、科技报道和人物写作里最擅长提问的人——程曼祺（《晚点聊 LateTalk》）、"
 updated: 2026-06-29
 title: "媒体人播客化（专业提问者重做播客）"
 ---

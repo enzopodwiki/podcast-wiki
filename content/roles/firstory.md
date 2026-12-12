@@ -3,7 +3,8 @@ type: platform
 markets: [taiwan]
 language: zh
 aliases: [Firstory, 台湾播客平台]
-sources: 12
+sources: 13
+description: "台湾本土 Podcast 平台，2018 年由三位清华大学毕业生创立，2019 年从声音交友 App 转型为播客托管平台。"
 updated: 2026-05-28
 title: "Firstory"
 ---

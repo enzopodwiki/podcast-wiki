@@ -6,6 +6,8 @@ aliases: [到海外去]
 host: 声动活泼
 publisher: 声动活泼
 sources: 1
+stub: true
+description: "声动活泼旗下播客，专注讲述中国企业家出海故事。"
 updated: 2026-05-20
 title: "《到海外去》"
 ---

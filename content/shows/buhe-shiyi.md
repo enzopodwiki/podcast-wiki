@@ -5,6 +5,7 @@ language: zh
 aliases: [不合时宜, Inconvenient Questions, 不合时宜]
 launched: 2019-12
 sources: 3
+description: "以女性视角和跨文化观点探讨社会、文化与国际议题的访谈类播客，2019 年底由三位前媒体人共同创办。已出 249+ 期（截至 2026 年），主要分发于小宇宙、截至 2026 小宇宙订阅 55 万+。"
 updated: 2026-06-06
 title: "《不合时宜》"
 ---

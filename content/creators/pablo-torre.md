@@ -6,6 +6,7 @@ aliases: [Pablo Torre]
 role: 体育记者 / 播客主播
 affiliation: Meadowlark Media
 sources: 2
+description: "美国体育记者、播客主播，Pablo Torre Finds Out 主理人。哈佛毕业，曾任《体育画报》专职撰稿人、ESPN 资深撰稿人与主持（Around the Horn、"
 updated: 2026-06-06
 title: "Pablo Torre"
 ---

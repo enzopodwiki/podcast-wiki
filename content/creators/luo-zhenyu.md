@@ -6,6 +6,8 @@ aliases: [罗振宇, 罗胖]
 role: 创业者 / 知识付费内容人
 affiliation: 得到 / 罗辑思维
 sources: 1
+stub: true
+description: "知识付费时代的代表人物。承接了 2016 年分答打开的知识付费红利——通过得到 App 把 IP 流量从开放平台引到自有封闭平台。"
 updated: 2026-05-19
 title: "罗振宇 (罗胖)"
 ---

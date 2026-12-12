@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [书评播客, 出版播客, 文化播客, 阅读播客]
 sources: 2
+description: "出版机构、编辑及爱书人以图书、阅读、出版文化为核心内容的播客类型。2020 年起随中文播客爆发而集中涌现，是文化类播客中最早建立品牌矩阵的垂类。"
 updated: 2026-06-03
 title: "出版/书评播客"
 ---

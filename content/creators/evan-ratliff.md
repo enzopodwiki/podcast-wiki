@@ -5,6 +5,8 @@ language: en
 aliases: [Evan Ratliff]
 role: 记者 / 主持人 / 制作人
 sources: 1
+stub: true
+description: "美国科技记者，也是《Longform》播客的联合主持人之一。2024 年发起独立播客《Shell Game》，被视为美国叙事播客后崩塌时代的范例。"
 updated: 2026-05-19
 title: "Evan Ratliff"
 ---

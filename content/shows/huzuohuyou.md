@@ -7,6 +7,7 @@ host: 程衍樑、杨一
 publisher: JustPod
 launched: 2018-02-03
 sources: 5
+description: "程衍樑（前《界面新闻》记者）与 杨一（前上海电视台编辑）2018 年创办的JustPod旗下播客。在复旦《对话的力量》报告中被定位为\"准专业\"内容生产的代表节目之一。"
 updated: 2026-06-04
 title: "《忽左忽右》"
 ---

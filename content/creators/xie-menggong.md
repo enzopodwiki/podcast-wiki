@@ -4,6 +4,8 @@ markets: [taiwan]
 language: zh
 aliases: [谢孟恭, GooAye]
 sources: 1
+stub: true
+description: "台湾《股癌》主播，以财经股市分析为核心，是台湾 2020 年 Podcast 元年的重要推手之一。"
 updated: 2026-05-20
 title: "谢孟恭"
 ---

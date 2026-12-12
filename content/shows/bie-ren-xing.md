@@ -7,6 +7,7 @@ host: Alexwood
 publisher: BIE别的女孩
 launched: 2018-08-24
 sources: 1
+description: "BIE别的女孩旗下播客，Alexwood主持。话题从性别、种族、政治聊到死亡、音乐、冥想，嘉宾从明星到素人。名称取自 Alexwood 在 VICE 上的同名专栏。"
 updated: 2026-05-20
 title: "《别任性》"
 ---

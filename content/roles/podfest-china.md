@@ -9,6 +9,7 @@ aliases:
   - PodFest China 中文播客大会
 type_org: 线下播客活动品牌
 sources: 5
+description: "中国首个聚焦播客的年度线下活动品牌，由 JustPod 发起，联合创始人为 Rebecca Kanthor、徐婧艾、杨一。"
 updated: 2026-06-04
 title: "PodFest China"
 ---

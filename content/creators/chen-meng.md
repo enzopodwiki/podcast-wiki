@@ -6,6 +6,8 @@ aliases: [陈萌]
 role: 体育媒体人 / 播客主播
 affiliation: 不懂球
 sources: 1
+stub: true
+description: "前 搜狐体育 资深媒体人，足球播客 《不懂球》 主播。多年体育行业背景与足球报道经验，为节目带来敏锐选题与强嘉宾人脉。"
 updated: 2026-06-03
 title: "陈萌"
 ---

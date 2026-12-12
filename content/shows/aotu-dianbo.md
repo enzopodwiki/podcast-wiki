@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [凹凸电波]
 sources: 3
+description: "中国大陆头部播客之一。在 2025 年益普索报告中被作为\"头部播客是新锐品牌从 0 到 1 的认知加速器\"的关键案例。"
 updated: 2026-05-25
 title: "《凹凸电波》"
 ---

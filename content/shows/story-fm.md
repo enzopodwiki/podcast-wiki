@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [故事 FM, Story FM]
 sources: 9
+description: "中国大陆最具代表性的叙事类电台节目之一，与《大内密谈》并列被吴怼怼称为\"老牌电台节目，一直在可持续生产\"。是中文播客圈在喜马拉雅/蜻蜓/分答/得到的\"弯路时期\"少数坚持做叙事内容的力量。"
 updated: 2026-05-24
 title: "《故事 FM》"
 ---

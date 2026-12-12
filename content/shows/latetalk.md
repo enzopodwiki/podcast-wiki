@@ -6,6 +6,7 @@ aliases: [晚点聊, 晚点聊 LateTalk, LateTalk]
 host: 程曼祺 等
 publisher: 晚点 LatePost
 sources: 1
+description: "《晚点 LatePost》出品的科技商业访谈播客，程曼祺为主创之一。把《晚点》对科技公司、AI、产业变化和商业人物的报道与观察，延伸到长对话形态——\"不是把文章用声音再读一遍，"
 updated: 2026-06-29
 title: "《晚点聊 LateTalk》"
 ---

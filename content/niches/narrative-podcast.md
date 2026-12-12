@@ -1,7 +1,8 @@
 ---
 type: niche
 markets: [us, china-mainland, taiwan]
-sources: 9
+sources: 8
+description: "由单一记者-主持人引导、以多集调查报道驱动的叙事性播客类型。2014 年《Serial》开启黄金时代，2025 年宣告产业崩塌。"
 updated: 2026-06-04
 title: "叙事播客 (Narrative Podcast)"
 ---

@@ -6,6 +6,7 @@ aliases: [Vibration 歪波音室, 歪波音室, Vibration]
 host: 拾壹
 launched: 2019
 sources: 1
+description: "中国大陆 音乐赏析/分享 类单口播客，主播 拾壹。2019 年首期，到访谈时近 60 期。以专辑为单位听歌、网状串联音乐人与流派，"
 updated: 2026-06-03
 title: "《Vibration 歪波音室》"
 ---

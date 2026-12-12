@@ -6,6 +6,8 @@ aliases: [小张, 治治]
 role: 播客主播
 affiliation: 《贤者时间》（Marcast）
 sources: 1
+stub: true
+description: "《贤者时间》 的双主播，一对好友兼室友——2019 年底把两人在北京出租屋的睡前聊天录成节目。两人内容互补、情绪平衡，被听友形容为\"照亮黑夜的床头灯\"。"
 updated: 2026-06-04
 title: "小张 & 治治"
 ---

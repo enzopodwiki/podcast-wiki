@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [商业播客, 商业财经播客, 科技商业播客]
 sources: 5
+description: "聚焦 商业、营销、创投、互联网/产品 的播客垂类。是中文播客里商业化讨论最集中、与品牌/广告关系最深的一类——既谈商业，自身也常走在变现探索前沿。"
 updated: 2026-06-29
 title: "商业播客"
 ---

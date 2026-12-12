@@ -7,6 +7,7 @@ host: 声动活泼团队（黄迪/李鑫/拾壹）
 publisher: 声动活泼
 launched: 2020-01
 sources: 3
+description: "声动活泼旗下播客，定位\"撕碎主流，反叛平庸\"，聚焦时尚潮流与商业文化。"
 updated: 2026-06-03
 title: "《反潮流俱乐部》"
 ---

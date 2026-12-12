@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [天真不天真, 杨天真播客]
 sources: 2
+description: "名人主播 杨天真（知名经纪人、创业者）的播客节目，是中文播客\"名人入驻+视频化再分发\"商业化路径的代表案例。"
 updated: 2026-05-24
 title: "《天真不天真》"
 ---

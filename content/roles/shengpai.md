@@ -7,6 +7,7 @@ type_org: 播客分发工具 / SaaS
 launched: 2020-05
 founders: [朱峰, 老袁]
 sources: 1
+description: "中文播客的多平台分发 SaaS 工具。2020 年 5 月由播客公社与津津乐道网络联合发布，联合创始人为朱峰（技术）与老袁（商务）。"
 updated: 2026-05-20
 title: "声湃（原名音播）"
 ---

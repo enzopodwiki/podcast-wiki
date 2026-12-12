@@ -6,6 +6,7 @@ aliases: [李如一, Li Ruyi]
 role: 播客人 / 词典编纂者 / 媒体人
 affiliation: IPN
 sources: 3
+description: "中文播客先驱，IPN 播客网络创始人（2014）。《一天世界》主播，职业词典编纂者，文字匠人。中文播客圈\"泛用型播客客户端\"这一核心术语的发明者，\"海派播客\"风格的定义者。"
 updated: 2026-06-05
 title: "李如一"
 ---

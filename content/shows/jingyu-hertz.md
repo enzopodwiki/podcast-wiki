@@ -6,6 +6,7 @@ aliases: [鲸鱼赫兹, 鲸鱼Hz, JingyuHz]
 publisher: 028.C 青年创意社区
 launched: 2021
 sources: 1
+description: "成都出品的饮食文化与城市探索播客。\"一档自由探索城市风味的饭文化类播客\"（饭=吃饭，谐音\"泛\"）。四位主播均生活在成都少城片区，从北京来成都从事创意产业。"
 updated: 2026-05-20
 title: "《鲸鱼赫兹》"
 ---

@@ -5,6 +5,7 @@ language: zh
 aliases: [漫谈, 漫谈 Light the Star, Light the Star]
 host: 卫诗婕
 sources: 1
+description: "卫诗婕主创的科技商业访谈播客。她把过去做社会调查、特稿记者、科技媒体主编的经历，转化成节目里持续展开的议题与人物访谈。"
 updated: 2026-06-29
 title: "《漫谈 Light the Star》"
 ---

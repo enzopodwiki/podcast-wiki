@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [知识付费]
 sources: 4
+description: "中国大陆 2016 年起兴起的内容付费类型——以结构化知识/专业 KOL/付费课程为核心的音频商业模式。在中文音频行业的演化里，是介于\"FM 平台\"和\"播客\"之间的一个重要弯路。"
 updated: 2026-05-25
 title: "知识付费"
 ---

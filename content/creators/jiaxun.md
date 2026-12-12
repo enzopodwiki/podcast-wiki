@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [佳勋, Jiaxun]
 sources: 1
+description: "声动活泼前制作人，《跳进兔子洞》（Seasons 1–3）制作人。中文播客圈极少数真正执行调查叙事的制作人之一，有财新媒体采访背景和美国留学/工作经历。完成第三季后离开声动活泼，节目完结。"
 updated: 2026-05-20
 title: "佳勋"
 ---

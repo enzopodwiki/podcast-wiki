@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [纵横四海]
 sources: 2
+description: "中文播客女性主义议题代表节目之一。单集《从零开始的女性主义？+ 聊聊再见爱人 4》评论数 5705 条——是复旦《对话的力量》报告\"再见爱人 4\"案例 13 期分析节目中评论量最大的一期。"
 updated: 2026-06-06
 title: "《纵横四海》"
 ---

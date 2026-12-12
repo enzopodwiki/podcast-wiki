@@ -6,6 +6,7 @@ aliases: [报导者, 报导者, The Reporter, Twreporter]
 country: 台湾
 type_org: 非营利网络深度报道媒体
 sources: 2
+description: "台湾非营利网络深度报道媒体，靠读者捐款运营。2020 年与SoundOn合作推出新闻类播客《The Real Story》。"
 updated: 2026-05-29
 title: "《报导者》"
 ---

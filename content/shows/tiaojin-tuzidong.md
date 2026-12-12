@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [跳进兔子洞, Tiao Jin Tu Zi Dong]
 sources: 1
+description: "声动活泼出品的声音特稿（调查叙事类播客），共三季（2022–2024）。中文世界极稀缺的付费调查报道播客，第三季付费上线后获 4000+ 付费听众，受媒体人广泛好评。"
 updated: 2026-05-20
 title: "《跳进兔子洞》"
 ---

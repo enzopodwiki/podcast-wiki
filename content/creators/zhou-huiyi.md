@@ -4,6 +4,8 @@ markets: [taiwan]
 language: zh
 aliases: [周慧仪, Zhou Huiyi]
 sources: 1
+stub: true
+description: "台湾播客创作者，《转角国际》前编辑。马来西亚华人，东南亚与人权议题专家。以\"缅甸记者\"系列叙事类播客获得 2024 年亚洲人权新闻奖 Podcast 荣誉奖，"
 updated: 2026-06-06
 title: "周慧仪"
 ---

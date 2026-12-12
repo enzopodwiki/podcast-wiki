@@ -7,6 +7,8 @@ type_org: 性别内容平台 / 播客出品方
 launched: 2018-07-30
 parent: BIE别的
 sources: 1
+stub: true
+description: "中文性别内容平台，隶属\"BIE别的\"品牌（前 VICE 中国团队 2018 年重组创立）。主理人Alexwood。"
 updated: 2026-05-20
 title: "BIE别的女孩"
 ---

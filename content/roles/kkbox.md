@@ -5,6 +5,7 @@ language: zh
 aliases: [KKBOX]
 country: 台湾
 sources: 2
+description: "台湾本土音乐串流\"老大哥\"，2005 年由林冠群创办，累积 15 年、全球约 1,000 万用户（2020 年）。全集团营收 30-40 亿台币、600 多人，服务台港澳新马日。"
 updated: 2026-05-24
 title: "KKBOX"
 ---

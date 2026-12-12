@@ -7,6 +7,7 @@ host: 郝海龙、有才
 launched: ~2016
 status: 停更
 sources: 1
+description: "中国大陆早期独立 泛科技 播客，由 郝海龙（海龙）与 有才（程序员）合作主持，挂在自建站 banlan.show（曾因备案问题下线，网易云音乐仍可听）。"
 updated: 2026-06-03
 title: "《比特新声》"
 ---

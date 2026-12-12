@@ -6,6 +6,7 @@ aliases: [Alexwood, 哎伍德]
 role: 播客主播 / 性别学者 / 媒体人
 affiliation: BIE别的女孩
 sources: 1
+description: "《别任性》主播，BIE别的女孩主理人。心理学硕士、性与性别研究博士（新西兰），前 VICE 中国\"性与性别\"内容编辑。学术出身的中文播客罕见案例：以做论文的思维做传播。"
 updated: 2026-05-20
 title: "Alexwood"
 ---

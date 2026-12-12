@@ -8,6 +8,7 @@ publisher: 独立制作
 launched: 2022-06
 format: 叙事类播客
 sources: 1
+description: "台湾独立叙事播客，陈莉雅制作，以普通人的生命经验折射台湾社会微趋势。受《故事 FM》（大陆）和 NYT《Modern Love》启发创作。"
 updated: 2026-05-20
 title: "《一手故事》"
 ---

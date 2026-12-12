@@ -4,6 +4,7 @@ markets: [us]
 language: zh
 aliases: [NYT, The New York Times, 纽约时报, 纽时]
 sources: 2
+description: "《纽约时报》是把音频做成核心战略、并最早跑通\"订阅驱动\"音频模式的传统媒体标杆。本页只记录关键事实，供 wiki 串联；完整叙述见原文。"
 updated: 2026-06-06
 title: "纽约时报"
 ---

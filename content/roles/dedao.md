@@ -5,6 +5,8 @@ language: zh
 aliases: [得到, 得到 App, Dedao]
 country: 中国大陆
 sources: 1
+stub: true
+description: "罗振宇、脱不花共同打造的知识服务 App。承接了 2016 年知识付费红利的最大赢家——分答只是拉开了大幕，得到接住了流量与商业模式。"
 updated: 2026-05-19
 title: "得到"
 ---

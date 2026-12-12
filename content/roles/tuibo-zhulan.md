@@ -1,11 +1,12 @@
 ---
 type: org
-markets: [china-mainland, taiwan, us]
+markets: [us, china-mainland, taiwan]
 language: zh
 aliases: [推播助栏, EnrichPodwave]
 type_org: 行业媒体 / newsletter
 country: 中国大陆
 sources: 19
+description: "是一个关于中文播客的媒体计划（enrichpodwave.substack.com），由 newsletter、配套播单和播客 「独自游」组成，由中文播客报导者 Enzo 创立。"
 updated: 2026-06-04
 title: "推播助栏"
 ---

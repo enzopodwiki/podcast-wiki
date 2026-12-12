@@ -6,7 +6,9 @@ aliases: [北海怪兽]
 host: 若冰, 花生酱
 publisher: 三明治 Soundwich
 launched: 2020
-sources: 1
+sources: 2
+stub: true
+description: "若冰与花生酱（在「三明治」每日书社群里认识的陌生人）共同创立的播客。两人当时一个在北京，一个在上海，从未见过面，全程远程录制。隶属于三明治播客厂牌 Soundwich。"
 updated: 2026-05-20
 title: "《北海怪兽》"
 ---

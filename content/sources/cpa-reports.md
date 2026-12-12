@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [CPA白皮书, 播客营销白皮书, CPA中文播客白皮书, CPA播客]
 sources: 4
+description: "CPA（China Podcast Alliance / 中文播客社区）出品的年度播客白皮书，是中文播客商业化视角最系统的纵向调研数据。"
 updated: 2026-06-06
 title: "CPA 播客白皮书摘要（2023 / 2024 / 2025 / 2026）"
 ---

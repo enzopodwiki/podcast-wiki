@@ -4,6 +4,8 @@ markets: [china-mainland]
 language: zh
 aliases: [韩夏]
 sources: 1
+stub: true
+description: "独立导演 / 制片人，微博近 50 万粉丝（@原来是西门大嫂的好友圈）。播客《喷嚏》联合主播。"
 updated: 2026-05-20
 title: "韩夏"
 ---

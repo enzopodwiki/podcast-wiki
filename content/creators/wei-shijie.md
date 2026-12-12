@@ -5,6 +5,8 @@ language: zh
 aliases: [卫诗婕]
 role: 科技商业记者/作者 / 播客主播
 sources: 1
+stub: true
+description: "科技商业内容创作者，播客 《漫谈 Light the Star》 主创。把过去做 社会调查、特稿记者、科技媒体主编 的经历，转化成《漫谈》里的科技商业访谈。"
 updated: 2026-06-29
 title: "卫诗婕"
 ---

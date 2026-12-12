@@ -5,8 +5,9 @@ language: en
 aliases: [YouTube, 油管, 油土鳖, YouTube Podcasts]
 country: 美国
 parent: Google / Alphabet
-sources: 10
-updated: 2026-10-01
+sources: 11
+description: "全球最大视频平台，自 2023 年起成为美国第一大播客收听/收看平台——以\"免费 + 视频 + 算法发现 + 高 CPM 货币化\"四件套，把播客从纯音频生态拉向视频化，重塑了行业的发现路径与变现逻辑。"
+updated: 2026-12-10
 title: "YouTube"
 ---
 
@@ -59,6 +60,14 @@ title: "YouTube"
 - **影视业反向收购播客**（2026）：当播客忙着影视化，影视产业反过来买下播客——Netflix 与 Spotify、iHeartMedia 签约（2026.01.11 起上架播客）、Fox 把《Crime Junkie》上架 Tubi。**美国每 10 个听众就有 3 个用视频平台收看播客**。 2026-好聽又要好看！影片 Podcast 的時代已經到來｜天下雜誌
 - **对中文市场的范本效应**：[[roles/bilibili|B 站]]"唯一被验证的中长内容平台 + 二创生态 + 客厅 OTT"的打法，本质是对 YouTube 视频播客模式的本土化；变现端却天差地别（YouTube CPM ~$18 vs 大陆约 0.05-0.1 元）。
 
+## 全球播客订阅榜：非美国节目登顶（2026.11）
+
+**2026 年 11 月 1 日，英国《[[shows/diary-of-a-ceo|The Diary of a CEO]]》以 2130 万订阅超过 [[creators/joe-rogan|JRE]] 的 2120 万，成为 YouTube 播客榜第一**——YouTube 公开计数四舍五入到三位有效数字，真实差距可能只是舍入误差到约 20 万，但这是 JRE 首次让出该位置。
+
+- **多语言音轨是最大的增长杠杆**：DOAC 2026 年观看中约 **2.61 亿次（23.3%）来自非英语音轨**（西班牙语领先，其后俄语、德语、葡萄牙语、法语）；泽连斯基访谈以乌克兰语录制、两名人类口译在场，再用 **AI 语音技术发布 20+ 语言版本**，10 天破 700 万观看。Bartlett：把每期译成 20 多种语言"是难以置信的解锁"。
+- **规模**：DOAC 2026.01.01–10.30 全格式观看超 **10 亿次**（2025 同期 3.99 亿，约 2.6 倍），来自 87 期完整视频；不到一年订阅从 1420 万涨到 2130 万（+50%）。
+- **平台机制含义**：YouTube 的**多语言音轨 + AI 配音**正在把播客的"发现"从单语市场扩展到全球——这是此前"Shorts 引流 + 长视频留存"之外的新增长维度，也让非英语母语市场（如西班牙语、俄语）成为头部节目的真实增量。 2026-Why The Diary Of A CEO Beat Joe Rogan on YouTube
+
 ## 评价 / 局限
 
 - **触及强、计量不对等**：YouTube 播放量与传统播客下载量在货币化与参与计量上并不互通；"看视频"是否等于"听播客"仍有争议。
@@ -86,3 +95,4 @@ title: "YouTube"
 - 2026-好聽又要好看！影片 Podcast 的時代已經到來｜天下雜誌
 - 2025-视频播客
 - Podcast-Landscape-2026-Part-One-Core-Consumption-Metrics.pdf
+- 2026-Why The Diary Of A CEO Beat Joe Rogan on YouTube

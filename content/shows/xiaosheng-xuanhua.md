@@ -6,6 +6,7 @@ aliases: [小声喧哗]
 host: 刁刁, Ina, Izzy, Afra
 launched: 2018-03-08
 sources: 2
+description: "成立于 2018 年国际妇女节（3 月 8 日） 的旗帜性华语女性主义播客。四位 90 后在美华人女性主播，以流行文化为文本，解析性别、种族、政治与哲学。"
 updated: 2026-05-21
 title: "《小声喧哗》"
 ---

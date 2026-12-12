@@ -6,6 +6,7 @@ aliases: [台湾通勤第一品牌, 台通]
 host: 李毅诚
 launched: ~2019
 sources: 2
+description: "主播李毅诚主持，以广义社会文化评论为核心，是台湾 2020 年 Podcast 元年「三本柱」之一。节目名直接点出其通勤伴听定位。"
 updated: 2026-05-28
 title: "《台湾通勤第一品牌》"
 ---

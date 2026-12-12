@@ -6,6 +6,7 @@ aliases: [利器, 利器 IO, liqi.io, The Offline]
 type_org: 行业媒体 / 访谈来源
 country: 中国大陆
 sources: 9
+description: "中文创作者访谈媒体，主题\"创造者和他们的工具\"，网站 liqi.io（隶属 The Offline）。以问答体访谈呈现各类创作者用什么硬件/软件、如何工作。"
 updated: 2026-06-03
 title: "利器"
 ---

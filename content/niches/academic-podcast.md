@@ -1,9 +1,10 @@
 ---
 type: niche
-markets: [china-mainland, us]
+markets: [us, china-mainland]
 language: zh
 aliases: [学术播客, 知识型播客]
 sources: 1
+description: "以学术研究者为主播、以学术理论或社会议题为核心内容的播客类型。在中文播客生态中，2020-2021 年起显著兴起，成为打通\"学术圈\"与\"大众\"之间鸿沟的重要媒介。"
 updated: 2026-05-20
 title: "学术播客"
 ---

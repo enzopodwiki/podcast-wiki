@@ -6,6 +6,7 @@ aliases: [百灵果, 百灵果News, BlingBling News]
 host: 百灵果News
 launched: ~2019
 sources: 2
+description: "全称《百灵果 News》，以国际新闻解析与时事评论为核心，是台湾 2020 年 Podcast 元年「三本柱」之一，长期盘踞 Apple Podcast 台湾排行榜前三名。"
 updated: 2026-05-28
 title: "《百灵果》"
 ---

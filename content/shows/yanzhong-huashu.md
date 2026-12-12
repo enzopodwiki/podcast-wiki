@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [岩中花述]
 sources: 4
+description: "中国大陆最成功的品牌播客之一，由时尚品牌 GIADA 出品。以主持人与女性嘉宾的深度对谈探讨\"女性如何理解女性力量\"，被反复作为\"品牌播客标杆案例\"引用。"
 updated: 2026-06-06
 title: "《岩中花述》"
 ---

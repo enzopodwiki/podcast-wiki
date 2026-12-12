@@ -8,6 +8,7 @@ affiliation: JustPod 旗下
 editor: 杨一
 reporter: 陈恒一
 sources: 9
+description: "JustPod 旗下的播客行业媒体，主编为杨一，记者为陈恒一。2020 年前后持续采访中文播客创作者与行业人士，是当时最系统性记录中文播客早期生态的媒体之一。"
 updated: 2026-06-11
 title: "播客一下"
 ---

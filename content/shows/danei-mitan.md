@@ -6,7 +6,8 @@ aliases: [大内密谈]
 host: 相征
 publisher: 深夜谈谈
 launched: 2013-06-06
-sources: 5
+sources: 6
+description: "相征创立，深夜谈谈出品。中文播客史上持续时间最长、商业化最成熟的老牌节目之一，连续七年获 Apple Podcasts 年度精选。"
 updated: 2026-05-24
 title: "《大内密谈》"
 ---

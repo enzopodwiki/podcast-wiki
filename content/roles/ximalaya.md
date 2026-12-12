@@ -5,7 +5,8 @@ language: zh
 aliases: [喜马拉雅, 喜马拉雅 FM, Ximalaya]
 country: 中国大陆
 hq: 上海
-sources: 8
+sources: 9
+description: "中国大陆头部\"泛音频\"平台，上海公司，CEO 余建军。代表着\"非播客\"路径的中文音频商业模式——以有声书、知识付费、版权大 IP（如郭德纲）为核心。"
 updated: 2026-05-28
 title: "喜马拉雅"
 ---

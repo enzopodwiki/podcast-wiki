@@ -4,6 +4,7 @@ markets: [us]
 language: en
 aliases: [SiriusXM, Sirius, Sirius XM, 天狼星]
 sources: 7
+description: "美国卫星广播巨头，2020 年代起成为播客领域重要的分发方 / 版权采买方与订阅运营商——以重金签独家分发 + 捆绑订阅为打法，"
 updated: 2026-10-01
 title: "SiriusXM"
 ---
@@ -17,7 +18,7 @@ title: "SiriusXM"
 
 ## 收缩与调整（2023）
 
-与 iHeart、NPR 等同行一样经历**播客业务裁员与预算削减**，属当年媒体/科技公司整体降本潮的一部分。2023-Spotify’s $1 Billion Podcast Bet Turns Into a Serial Drama - WSJ
+与 iHeart、NPR 等同行一样经历**播客业务裁员与预算削减**，属当年媒体/科技公司整体降本潮的一部分。2023-Spotify’s USD 1 Billion Podcast Bet Turns Into a Serial Drama - WSJ
 
 ## 抢签头部 + 订阅捆绑（2024）
 
@@ -47,7 +48,7 @@ Sounds Profitable《[[sources/podcast-landscape-reports|The Podcast Landscape]]�
 - 2024-A Few Blockbuster Podcasts Are Making All the Money
 - 2025-播客在美国为什么这么火？- 虎嗅网
 - 2022-How corporate takeovers are fundamentally changing podcasting _ Nieman Journalism Lab
-- 2023-Spotify’s $1 Billion Podcast Bet Turns Into a Serial Drama - WSJ
+- 2023-Spotify’s USD 1 Billion Podcast Bet Turns Into a Serial Drama - WSJ
 - 2024-Why podcast execs are making a play for advertisers’ influencer budgets - Digiday
 - 2025-The Podcast Landscape
 - Podcast-Landscape-2026-Part-One-Core-Consumption-Metrics.pdf

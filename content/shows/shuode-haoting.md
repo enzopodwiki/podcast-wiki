@@ -6,6 +6,8 @@ aliases: [说得好听]
 host: 申申
 launched: ~2022
 sources: 1
+stub: true
+description: "中国大陆 音乐 播客，主播 申申（音乐行业 10+ 年从业者）。属 音乐播客。来源：播客荚深访。"
 updated: 2026-06-03
 title: "《说得好听》"
 ---

@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [壮游者, 壮游者Yang, Yang]
 sources: 1
+description: "\"人文声音游记\"播客，主播 Yang，2019.07 第一期上线，全平台 5 万+订阅、每月至少更新 3 期。\"壮游（grand tour）\"源自文艺复兴后欧洲贵族子弟的成年礼长途旅行——Yang 本…"
 updated: 2026-06-06
 title: "壮游者"
 ---

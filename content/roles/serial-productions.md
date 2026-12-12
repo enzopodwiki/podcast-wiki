@@ -6,6 +6,8 @@ aliases: [Serial Productions]
 country: 美国
 status: 现为 NYT 旗下
 sources: 2
+stub: true
+description: "由《Serial》团队衍生的播客制作公司，以高制作水准的多集叙事/调查节目著称。"
 updated: 2026-05-24
 title: "Serial Productions"
 ---

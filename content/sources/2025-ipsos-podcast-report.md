@@ -5,6 +5,7 @@ language: zh
 publisher: 益普索 Ipsos × 日谈公园
 published: 2025-10
 sources: 1
+description: "发布方：益普索 Ipsos × 日谈公园 发布日期：2025 年 10 月 篇幅：50 页 PPT 算法模型：益普索 3M 品牌增长路径 + Brand Mental Network (BMN)"
 updated: 2026-05-19
 title: "《声入人心》2025 年播客行业报告"
 ---

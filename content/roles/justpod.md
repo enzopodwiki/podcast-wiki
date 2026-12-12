@@ -5,7 +5,8 @@ language: zh
 aliases: [JustPod]
 country: 中国大陆
 type_org: 独立播客厂牌
-sources: 11
+sources: 13
+description: "中国大陆最早的独立播客制作公司之一，由程衍樑等媒体出身者创立。以品牌定制播客为核心商业模式，运营自有旗舰节目《忽左忽右》，是中文播客 PGC 化与商业化路径上最早被市场验证的厂牌。"
 updated: 2026-06-04
 title: "JustPod"
 ---

@@ -6,6 +6,7 @@ aliases: [文化有限, We know nothing]
 host: 杨大壹、超哥、星光
 launched: ~2020
 sources: 1
+description: "中国大陆 泛文化/读书 播客，三位前同事好友 杨大壹、超哥、星光 主持，自称\"学习小组\"，节目是\"三个人友情的副产品\"。英文名 We know nothing（呼应苏格拉底\"我唯一知道的就是我一无所知…"
 updated: 2026-06-03
 title: "《文化有限》"
 ---

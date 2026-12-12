@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [王磬, Wang Qing]
 sources: 1
+description: "旅欧华人播客创作者与媒体人。《不合时宜》联合创始人。1989 年生，贵州凯里人，北京大学 + 荷兰莱顿大学毕业。前《界面新闻》国际报道主笔（2018-2024），"
 updated: 2026-05-20
 title: "王磬"
 ---

@@ -5,6 +5,8 @@ language: en
 launched: 2019-02
 publisher: Wondery
 sources: 1
+stub: true
+description: "Wondery 2019 年 2 月发布的真实犯罪叙事播客，由Eric Benson 和 Matthew Shaer 报道/主持。"
 updated: 2026-05-19
 title: "《Over My Dead Body》"
 ---

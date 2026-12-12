@@ -4,6 +4,8 @@ markets: [taiwan]
 language: zh
 aliases: [李毅诚, 逞诚]
 sources: 1
+stub: true
+description: "台湾《台湾通勤第一品牌》主播。"
 updated: 2026-05-20
 title: "李毅诚"
 ---

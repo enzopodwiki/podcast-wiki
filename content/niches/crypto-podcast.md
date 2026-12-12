@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [加密播客, Web3播客, 区块链播客]
 sources: 1
+description: "以加密货币、区块链、Web3 行业为核心的垂直播客。中文加密播客在 2018-2019 年萌发，2022 年后因其他表达方式（微博、短视频）系统性失效而迎来发展窗口。"
 updated: 2026-05-20
 title: "加密 / Web3 播客"
 ---

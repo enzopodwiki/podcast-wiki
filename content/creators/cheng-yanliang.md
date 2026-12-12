@@ -8,6 +8,7 @@ aliases:
 role: 创业者 / 播客厂牌联合创始人 / 主播
 affiliation: JustPod
 sources: 4
+description: "JustPod 联合创始人 + 《忽左忽右》 主持。前《界面新闻》记者——是中国大陆最早把\"给品牌定制做电台节目\"做成稳定商业模式的创业者之一。"
 updated: 2026-06-04
 title: "程衍樑"
 ---

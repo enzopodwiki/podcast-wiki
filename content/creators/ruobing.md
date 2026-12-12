@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [若冰]
 sources: 1
+description: "「若有所播」 栏目负责人，隶属于非虚构写作平台三明治；同时也是播客《北海怪兽》的主播之一。中文播客行业早期最重要的微观记录者之一。"
 updated: 2026-05-20
 title: "若冰"
 ---

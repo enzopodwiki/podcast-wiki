@@ -5,7 +5,8 @@ language: zh
 aliases: [相征]
 role: 播客创始人 / 音乐人 / 创业者
 affiliation: 大内密谈 / 深夜谈谈
-sources: 3
+sources: 2
+description: "《大内密谈》创始人，深夜谈谈核心。中文播客最早期的创作者之一，从 2013 年做到 2021 年持续七年，是大陆播客界\"坚持\"这一命题的极端案例。"
 updated: 2026-05-20
 title: "相征"
 ---

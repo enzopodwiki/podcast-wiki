@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [陈临风, Chen Linfeng]
 sources: 1
+description: "小宇宙前 COO（首席运营官）。主导平台内容运营、编辑推荐机制与商业化策略。2023 年 1 月接受《第一财经》YiMagazine 专访，全面披露 2022 年中文播客生态演变与平台策略。"
 updated: 2026-05-20
 title: "陈临风"
 ---

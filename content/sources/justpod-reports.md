@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [JustPod 播客新观察, JustPod 中文播客新观察]
 sources: 2
+description: "JustPod 发布的《中文播客新观察》系列报告，基于大规模受众问卷调研，是中文播客听众画像最系统的纵向数据来源。2022 年（N=1083，"
 updated: 2026-05-23
 title: "JustPod 中文播客新观察（2022 / 2024）"
 ---

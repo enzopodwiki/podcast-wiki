@@ -5,6 +5,7 @@ language: zh
 aliases: [小红书, RED, Xiaohongshu]
 country: 中国大陆
 sources: 1
+description: "中国生活方式社区平台（DAU 1 亿+），2024 年开始扶持播客主播——但其设想的\"播客\"形态与制作人预期存在显著错位。"
 updated: 2026-05-25
 title: "小红书"
 ---

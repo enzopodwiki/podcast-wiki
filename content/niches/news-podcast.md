@@ -2,6 +2,7 @@
 type: niche
 markets: [us, china-mainland, taiwan]
 sources: 16
+description: "由新闻机构或独立记者主导，以新闻报道/深度调查/时事议题为内容核心的播客垂类。本页结构：定义与边界 → 美国 → 台湾 → 中国大陆。"
 updated: 2026-06-29
 title: "新闻播客"
 ---

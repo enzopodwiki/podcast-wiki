@@ -4,6 +4,8 @@ markets: [china-mainland]
 language: zh
 aliases: [竹子, Zhuzi]
 sources: 1
+stub: true
+description: "国内初代 Vlogger，全平台粉丝超 500 万（微博/B 站/公众号）。播客《喷嚏》联合主播。曼彻斯特大学研究生毕业（2011）。"
 updated: 2026-05-20
 title: "竹子"
 ---

@@ -1,11 +1,12 @@
 ---
 type: creator
-markets: [china-mainland, us]
+markets: [us, china-mainland]
 language: zh
 aliases: [徐涛]
 role: 播客主播 / 媒体人 / 创业者
 affiliation: 声动活泼
-sources: 3
+sources: 2
+description: "《声东击西》主持人，声动活泼创始人。超过十年商业记者经历，曾任《第一财经周刊》助理总编辑和 36 氪驻硅谷负责人。"
 updated: 2026-05-20
 title: "徐涛"
 ---

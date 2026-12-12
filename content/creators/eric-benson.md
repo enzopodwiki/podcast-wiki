@@ -5,6 +5,7 @@ language: en
 aliases: [Eric Benson]
 role: 记者 / 主持人 / 制作人
 sources: 1
+description: "美国记者、播客主持人、制作人。曾任 Texas Monthly staff writer，2020.12 离职全职做播客。"
 updated: 2026-05-19
 title: "Eric Benson"
 ---

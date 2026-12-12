@@ -6,6 +6,8 @@ aliases: [跳岛FM, 跳岛]
 publisher: 中信大方
 launched: 2020
 sources: 1
+stub: true
+description: "中信大方（中信出版集团旗下品牌）出品的文化类播客。2020 年上线，是出版品牌播客中小宇宙订阅数 TOP 1（2021 年）；截至 2026 小宇宙订阅 32 万+。"
 updated: 2026-06-06
 title: "《跳岛FM》"
 ---

@@ -4,6 +4,7 @@ markets: [taiwan]
 language: zh
 aliases: [Firstory 年报, Firstory 数据报告]
 sources: 8
+description: "Firstory 自 2020 年起每年发布台湾 Podcast 市场数据报告，基于平台托管数据（创作者+听众），是台湾本土最连贯的量化数据序列。"
 updated: 2026-05-25
 title: "Firstory 台湾 Podcast 年报（2020-2026）"
 ---

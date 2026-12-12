@@ -5,6 +5,7 @@ language: en
 aliases: [Netflix, 网飞]
 country: 美国
 sources: 2
+description: "全球最大流媒体视频平台。2026 年起上架播客——与 Spotify、iHeartMedia 等签约引入内容（2026.01.11 起陆续上线），"
 updated: 2026-10-01
 title: "Netflix"
 ---

@@ -7,6 +7,7 @@ host: 小张、治治
 publisher: Marcast
 launched: 2019
 sources: 3
+description: "中国大陆 治愈系生活/友情 谈话播客，主播 小张 & 治治（好友兼室友），Marcast 旗下。以月为更新单位却每次都获巨大呼声（微博简介\"催更是没有用的，宝\"）。"
 updated: 2026-06-11
 title: "《贤者时间》"
 ---

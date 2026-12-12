@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [婊酱, BitchupFM, 婊酱FM]
 sources: 1
+description: "中国大陆最早的性积极（sex-positive）播客，也是最重要的女性主义播客之一。被学术期刊《Sexualities》（2024）收录为专题研究对象。"
 updated: 2026-05-23
 title: "《婊酱》（BitchupFM）"
 ---

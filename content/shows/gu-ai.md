@@ -6,6 +6,7 @@ aliases: [股癌, GooAye]
 host: 谢孟恭
 launched: ~2019
 sources: 1
+description: "主播谢孟恭主持，以财经股市解析为核心，是台湾 2020 年 Podcast 元年「三本柱」之一，长期盘踞 Apple Podcast 排行榜前三名（与《百灵果》、《台湾通勤第一品牌》轮换）。"
 updated: 2026-05-28
 title: "《股癌》"
 ---

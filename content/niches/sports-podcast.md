@@ -4,6 +4,7 @@ markets: [us, china-mainland]
 language: zh
 aliases: [体育播客, sports podcast]
 sources: 5
+description: "以体育赛事、运动员、球队/联盟文化为内容核心的播客垂类。美国是全球最成熟的体育播客市场，由退役/现役球星亲自下场主持是核心特征；中国大陆仍处早期、商业化困难。"
 updated: 2026-06-06
 title: "体育播客"
 ---

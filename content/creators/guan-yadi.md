@@ -6,6 +6,8 @@ aliases: [关雅荻]
 role: 播客活动发起人 / 策展人
 affiliation: 狂喜播客节 (Podfest China)
 sources: 1
+stub: true
+description: "狂喜播客节（Podfest China）发起人。中文播客线下生态的关键策展人之一。"
 updated: 2026-05-19
 title: "关雅荻"
 ---

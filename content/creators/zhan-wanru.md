@@ -4,6 +4,7 @@ markets: [taiwan]
 language: zh
 aliases: [詹婉如, Zhan Wanru]
 sources: 1
+description: "台湾声音新闻记者，《The Real Story》制作人（《报导者》）。保险系出身，横跨广播与播客领域，以深度人文题材见长。5 座广播金钟奖、多次卓越新闻奖、英国国际广播协会（IBA）奖得主。"
 updated: 2026-06-21
 title: "詹婉如"
 ---

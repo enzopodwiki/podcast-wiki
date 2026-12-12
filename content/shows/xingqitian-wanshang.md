@@ -7,6 +7,7 @@ host: Abby Huang
 publisher: 关键评论网 (The News Lens)
 launched: 2020-10
 sources: 1
+description: "关键评论网（The News Lens）旗下叙事类新闻播客。2020 年 10 月上线，共播出两季 17 集，每月更新一集。"
 updated: 2026-05-20
 title: "《星期天晚上》"
 ---

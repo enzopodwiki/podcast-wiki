@@ -4,6 +4,7 @@ markets: [china-mainland]
 language: zh
 aliases: [播客厂牌, 厂牌, podcast label]
 sources: 1
+description: "\"厂牌\"（Label）原指唱片公司，因早期中文播客创作者多有音乐背景而被沿用——指拥有多档节目、提供制作与宣发资源的播客机构。是中文播客行业化进程的标志。"
 updated: 2026-05-25
 title: "播客厂牌"
 ---

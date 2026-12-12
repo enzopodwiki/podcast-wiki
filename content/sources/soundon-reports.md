@@ -4,6 +4,7 @@ markets: [taiwan]
 language: zh
 aliases: [SoundOn 年报, SoundOn 声音经济报告]
 sources: 6
+description: "SoundOn 自 2020 年起每年发布台湾声音经济报告，是台湾 PGC 路线播客平台最重要的行业数据来源，也是台湾首家发布本土 Podcast 调查报告的平台。"
 updated: 2026-05-25
 title: "SoundOn 台湾声音经济报告（2020-2025）"
 ---

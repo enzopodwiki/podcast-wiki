@@ -4,6 +4,7 @@ markets: [us]
 language: en
 aliases: [Infinite Dial, The Infinite Dial, Edison Research年度报告]
 sources: 7
+description: "Edison Research 主持，Audacy + Cumulus Media + SiriusXM Media 联合赞助的美国播客听众年度调研。"
 updated: 2026-05-23
 title: "The Infinite Dial 历年报告（2020-2026）"
 ---

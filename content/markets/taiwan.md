@@ -2,6 +2,7 @@
 type: market
 markets: [taiwan]
 sources: 32
+description: "台湾 Podcast 生态：平台、广告变现、新闻与深度报导播客、与华语其他市场的关系。"
 updated: 2026-06-03
 title: "台湾市场"
 ---

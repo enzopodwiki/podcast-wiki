@@ -6,6 +6,7 @@ aliases: [去现场]
 host: 杨一
 launched: ~2019
 sources: 6
+description: "JustPod 原创播客矩阵成员（与《杯弓舌瘾》等并列），关注与媒体相关的人和事的访谈节目，由 杨一（JustPod 联合创始人、《忽左忽右》 共同主播）主理，并配套 「杨一的花园」会员计划。"
 updated: 2026-06-11
 title: "《去现场》"
 ---

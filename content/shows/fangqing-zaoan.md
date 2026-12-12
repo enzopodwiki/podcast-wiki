@@ -6,6 +6,7 @@ aliases: [放晴早安, 放晴公园]
 host: 方可成
 launched: 2020
 sources: 1
+description: "中国大陆以 \"解困式报道\"（solutions journalism） 为理念的播客，由 方可成 的 放晴公园 制作。是 2020 年看理想 × 喜马拉雅独家合作六档播客滚动上线中的第一档。"
 updated: 2026-06-03
 title: "《放晴早安》"
 ---

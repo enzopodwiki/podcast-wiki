@@ -5,6 +5,8 @@ language: zh
 aliases: [仲树]
 role: 学者 / 播客主播
 sources: 1
+stub: true
+description: "《独树不成林》 主播。美国高校政治哲学讲师，同时是政治哲学博士候选人。"
 updated: 2026-05-19
 title: "仲树"
 ---

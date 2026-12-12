@@ -6,6 +6,7 @@ aliases: [Pineapple Street, Pineapple Street Studios]
 country: 美国
 status: 已停业（2025.06）
 sources: 1
+description: "美国精品播客制作公司，由 Jenna Weiss-Berman 等人创办，以高制作水准的叙事/调查类节目著称。"
 updated: 2026-05-19
 title: "Pineapple Street Studios"
 ---

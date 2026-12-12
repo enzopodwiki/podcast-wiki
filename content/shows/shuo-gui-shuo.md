@@ -7,6 +7,8 @@ host: 李志明（李叔）
 publisher: 日谈公园
 launched: 2019-末至2020-初
 sources: 1
+stub: true
+description: "日谈公园孵化的独立对谈播客，由创始人李志明（李叔）主持。首集嘉宾为董宝石（演唱《野狼 Disco》一夜走红后的心态与东北文化复兴），定调偏严肃。"
 updated: 2026-05-20
 title: "《说归说》"
 ---

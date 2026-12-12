@@ -6,6 +6,7 @@ aliases: [IPN, IPN播客网络]
 founder: 李如一
 launched: 2014
 sources: 1
+description: "由李如一（《一天世界》主播）于 2014 年创立，是中文播客圈第一个播客网络（厂牌），被认为是\"海派播客\"风格的奠基者——早于JustPod、日谈公园的厂牌化。"
 updated: 2026-05-20
 title: "IPN 播客网络"
 ---

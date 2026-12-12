@@ -7,6 +7,7 @@ host: 杨贵智
 publisher: 法律白话文运动
 launched: 2019
 sources: 3
+description: "杨贵智（法律白话文运动站长）主持，以法律普及化解说为核心，在 Apple Podcast 台湾排行榜稳定于 10-15 名之间。"
 updated: 2026-05-29
 title: "《法客电台》"
 ---

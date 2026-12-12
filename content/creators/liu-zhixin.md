@@ -9,6 +9,7 @@ aliases:
 role: 记者 / 主持人
 affiliation: 报导者
 sources: 2
+description: "台湾《报导者》前副总编辑、《The Real Story》主持人。曾以国际报道为主，并在 2019 年作为嘉宾参与 SoundOn 原创播客《人渣文本特急开讲》，由此结识当时担任该节目制作人的蓝婉甄，"
 updated: 2026-05-29
 title: "刘致昕"
 ---

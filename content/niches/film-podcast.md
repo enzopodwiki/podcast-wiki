@@ -1,9 +1,10 @@
 ---
 type: niche
-markets: [china-mainland, us]
+markets: [us, china-mainland]
 language: zh
 aliases: [电影播客, 影评播客, 电影类播客]
 sources: 3
+description: "以 电影评论、电影文化、电影史 为核心的播客垂类。中文语境下\"影迷基数庞大、但电影文化根基较浅\"（对外开放后接触世界电影仅二三十年），为深度电影播客留出空间。"
 updated: 2026-06-03
 title: "电影播客"
 ---
