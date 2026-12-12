@@ -14,16 +14,14 @@
 import { promises as fs } from "node:fs";
 import path from "node:path";
 
-const VAULT = "/Users/enzo/Documents/文章/播客资料/资料汇总/wiki";
+// vault 路径可配置：VAULT（直接指向 wiki 目录）优先，其次 VAULT_ROOT + /wiki
+const VAULT_ROOT = process.env.VAULT_ROOT ?? "/Users/enzo/Documents/文章/播客资料/资料汇总"
+const VAULT = process.env.VAULT ?? path.join(VAULT_ROOT, "wiki")
 const DEST = path.join(import.meta.dirname, "content");
 
-// 不发布的运营/盘点页面
-const EXCLUDE_FILES = new Set([
-  "log.md",
-  "sources/source-inventory.md",
-  "选题池.md",
-]);
-const EXCLUDE_PREFIX = ["log-archive-"]; // log-archive-2026-05.md 等
+// 不发布的运营/盘点页面（操作日志已移出 wiki/，位于 vault 根的 logs/，天然不会被同步）
+const EXCLUDE_FILES = new Set(["sources/source-inventory.md", "选题池.md"]);
+const EXCLUDE_PREFIX = [];
 
 function shouldExclude(rel) {
   if (EXCLUDE_FILES.has(rel)) return true;

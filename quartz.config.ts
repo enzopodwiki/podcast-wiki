@@ -79,7 +79,8 @@ const config: QuartzConfig = {
       Plugin.FolderPage(),
       Plugin.TagPage(),
       Plugin.ContentIndex({
-        enableSiteMap: true,
+        // 站点为 noindex（见 head 的 robots meta），故不生成 sitemap.xml
+        enableSiteMap: false,
         enableRSS: true,
       }),
       Plugin.Assets(),
